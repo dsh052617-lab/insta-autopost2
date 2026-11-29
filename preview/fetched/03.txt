@@ -1,80 +1,46 @@
-URL: https://artificialanalysis.ai/models/gpt-6-2-astra
-SOURCE: Artificial Analysis (press)
-PUBLISHED: 2026-11-17
+URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
+SOURCE: Google (official)
+PUBLISHED: 2026-11-18
 
-GPT-6.2 Astra: Intelligence, Performance & Price Analysis
-Model summary
-GPT-6.2 Astra (Max) is amongst the leading models in intelligence, but particularly expensive when comparing to other models of similar price. It's also slower than average per task and somewhat verbose. The model supports text and image input, outputs text, and has a 1M tokens context window.
-GPT-6.2 Astra (Max) scores 62 on the Artificial Analysis Intelligence Index, placing it well above average among comparable models (median: 44). When evaluating the Intelligence Index, it generated 65.8M tokens, which is somewhat verbose in comparison to the median of 65.4M.
-Pricing for GPT-6.2 Astra (Max) is $8.00 per 1M input tokens (expensive, median: $2.00) and $40.00 per 1M output tokens (expensive, median: $10.00). On average, it costs $4.00 per task to evaluate GPT-6.2 Astra (Max) on the Intelligence Index.
-At 17.0 minutes per Intelligence Index task, GPT-6.2 Astra (Max) is slower than average compared with the median of 12.1 minutes for comparable models (lower is better).
-| Reasoning | Yes | 
-|---|---|
-| Default effort | medium | 
-| Input modality | Supports: text and image | 
-| Output modality | Supports: text | 
-| Context window | 1M ~1500 A4 pages of size 12 Arial font | 
-Metrics are compared against models of the same class:
-- Non-reasoning models → compared only with other non-reasoning models
-- Reasoning models → compared across both reasoning and non-reasoning
-- Open weights models → compared only with other open weights models of the same size class:
-- Tiny: ≤4B parameters
-- Small: 4B–40B parameters
-- Medium: 40B–150B parameters
-- Large: >150B parameters
-- Proprietary models → compared across proprietary and open weights models of the same price range, using a blended 3:1 input/output price ratio:
-- <$0.15 per 1M tokens
-- $0.15–$1 per 1M tokens
-- >$1 per 1M tokens
-Intelligence
-Artificial Analysis Intelligence Index by Open Weights / Proprietary
-Intelligence Index vs. Cost per Task
-Capability Indexes
-Incorporates 5 evaluations: AA-Briefcase v1.1, AA-Omniscience v1.1, HLE-Diamond, AutomationBench-AA, and GDP.pdf · Higher is better
-Incorporates 4 evaluations: AutomationBench-AA, AA-Briefcase v1.1, AA-Omniscience v1.1, and GDP.pdf · Higher is better
-Incorporates 5 evaluations: AA-Omniscience v1.1, AA-Briefcase v1.1, HLE-Diamond, GDP.pdf, and AutomationBench-AA · Higher is better
-Incorporates 5 evaluations: AA-Omniscience v1.1, AA-Briefcase v1.1, MLCR-AA, AutomationBench-AA, and HLE-Diamond · Higher is better
-Incorporates 7 evaluations: AA-Omniscience v1.1, CritPt v2 (Hard Subset), Terminal-Bench-Science 0.1, HLE-Diamond, Terminal-Bench 4.1, FrontierCode-AA 2.0, and AA-Briefcase v1.1 · Higher is better
-Evaluations
-AA-PersonalityBench
-Personality Indexes
-Cost
-Cost per Intelligence Index Task
-Cost to Run Artificial Analysis Intelligence Index
-Pricing: Cache Hit, Input, and Output
-Performance
-Measured by time per task (minutes), output speed (tokens per second), time to first answer token and time to first token (seconds)
-Time per Intelligence Index Task
-Output Speed
-Time to First Answer Token
-Token Use
-Output Tokens per Intelligence Index Task
-Context Window
-Context Window
-Further details
-|  |  |  |  |  |  |  |  | Weights |  | 
-|---|---|---|---|---|---|---|---|---|---|
-|  | OpenAI | 62 | - | 1M | $5.88 | 17.0 | 40 | Not available |  | 
-|  | OpenAI | 62 | - | 1M | $5.88 | 9.1 | 41 | Not available |  | 
-|  | OpenAI | 60 | - | 1M | $5.88 | 7.4 | 40 | Not available |  | 
-|  | OpenAI | 57 | - | 1M | $5.88 | 5.6 | 39 | Not available |  | 
-|  | OpenAI | 46 | - | 1M | $5.88 | 2.3 | 38 | Not available |  | 
-Frequently Asked Questions
-Common questions about GPT-6.2 Astra
-GPT-6.2 Astra was released on November 17, 2026.
-GPT-6.2 Astra was created by OpenAI.
-GPT-6.2 Astra has 5 effort levels: max, xhigh, high, medium, and low. GPT-6.2 Astra scores 62 (max), 62 (xhigh), 60 (high), 57 (medium), and 46 (low) on the Artificial Analysis Intelligence Index. GPT-6.2 Astra (Max) is well above average among other models in a similar price tier (median: 44).
-GPT-6.2 Astra takes 17.0 minutes (max), 9.1 minutes (xhigh), 7.4 minutes (high), 5.6 minutes (medium), and 2.3 minutes (low) per Intelligence Index task (based on OpenAI's API; lower is better). GPT-6.2 Astra (Max) is slower than average compared to other models in a similar price tier (median: 12.1 minutes).
-GPT-6.2 Astra has a time to first answer token of 188.56s (max), 59.61s (xhigh), 26.72s (high), 4.69s (medium), and 2.98s (low) (based on OpenAI's API). GPT-6.2 Astra (Max)'s time to first answer token is at the higher end compared to other models in a similar price tier (median: 13.00s).
-GPT-6.2 Astra costs $8.00 per 1M input tokens (at the higher end, median: $2.00) and $40.00 per 1M output tokens (at the higher end, median: $10.00), based on OpenAI's API.
-GPT-6.2 Astra costs $8.00 per 1M input tokens and $40.00 per 1M output tokens (based on OpenAI's API). For a blended rate (7:2:1 cache hit/input/output ratio), this is $5.88 per 1M tokens. Pricing may vary by provider. Compare provider pricing
-When evaluated on the Intelligence Index, GPT-6.2 Astra generated 65.8M output tokens (max), 27.1M output tokens (xhigh), 20M output tokens (high), 12.4M output tokens (medium), and 6.31M output tokens (low). GPT-6.2 Astra (Max)'s output token count is better than average compared to other models in a similar price tier (median: 65.4M).
-Yes, GPT-6.2 Astra is a reasoning model. It uses extended thinking or chain-of-thought reasoning to work through complex problems before providing an answer.
-GPT-6.2 Astra supports text and image input.
-GPT-6.2 Astra supports text output.
-Yes, GPT-6.2 Astra supports image input and can analyze, describe, and answer questions about images.
-Yes, GPT-6.2 Astra is multimodal. It can process text and image input and generate text output.
-GPT-6.2 Astra has a context window of 1M tokens. This determines how much text and conversation history the model can process in a single request.
-No, GPT-6.2 Astra is proprietary. The model weights are not publicly available.
-GPT-6.2 Astra is a proprietary model and OpenAI has not disclosed the model size or parameter count.
-GPT-6.2 Astra achieves a score of 62 (max), 62 (xhigh), 60 (high), 57 (medium), and 46 (low) on the Artificial Analysis Intelligence Index. This composite benchmark evaluates models across knowledge work, coding, science, and general knowledge.
+Introducing Gemini 4 Neon
+Last updated November 23, 2026
+Today, we’re introducing Gemini 4 Neon — bringing frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work, and science workflows.
+Neon ranks ahead of comparable models and #3 overall with a score of 61 on the Artificial Analysis Intelligence Index at its xhigh thinking level, landing just behind larger, slower models. On the Vals Index, Neon ranks #2 and lands on the Pareto frontier. Beyond just pushing on raw model capability, we’re continuing to make our models better to work with, Neon ranks #2 on steerability (adapting cleanly to mid-task user corrections) on the new Agent Arena Index. Neon also excels at multi-step instruction following and builds on our ongoing progress to curb fabrication, recording our lowest fabrication rate yet in internal Google Antigravity testing.
+The model is priced at $3 per million input tokens ($0.15 per million cached input tokens, a 95% discount) and $15 per million output tokens, with a 1 million-token context window.
+Gemini 4 Neon is rolling out today in the Gemini API in Google AI Studio, Gemini for business (via API and model dropdown), for paid Google AI Pro and Ultra subscribers in Google Antigravity, and for Pro and Ultra subscribers in the Gemini app.
+Delivers across enterprise, analytical, and scientific work
+Enterprise work lives in spreadsheets, PDFs, charts, audio, and video. Neon can synthesize across all of these inputs in a single 1 million-token context window and turns inputs into structured deliverables. Independent evaluations rank Neon as one of the top models and on benchmarks like the Vals Index, it ranks #2 (70.9%), and reaches #1 on both the Legal Research Bench and Tax Agent Bench.
+Neon also shows strong wins across categories on Surge AI, ranking #1 on most benchmarks across finance, accounting, spreadsheet modeling, and complex constraint following. It also scores 73.5% on Chartography for reading dense professional charts and performs on par with leading models on Agents' Last Exam v1.1 (75.8%). It achieves #1 overall on both Zapier’s AutomationBench (56.3%) and Andon Labs' Vending-Bench 2 ($16,843), a long-horizon simulation of running a business. Finally, it debuts #2 globally with a score of 1336 on Arena's new Agent Arena Index across 4,200+ real-world agent sessions.
+On scientific and mathematical reasoning, spanning quantitative analysis, mathematics, and technical research problems, Neon is best in class on Terminal-Bench Science (70.5%), RiemannBench (84.0%), and HLE-Diamond (71.3%).
+Built for production-ready code
+Engineered for long-running agent workflows, Neon sustains performance through complex, tool-heavy tasks end-to-end — whether running standalone or acting as a fast, high-judgment Orchestrator directing parallel Hydrogen subagents in Google Antigravity. It cuts down on redundant file reads, shares progress as it works, and handles context compaction reliably in long sessions.
+Across core developer and researcher workflows, Neon achieves frontier performance and is competitive with the leading models in its class, ranking #1 overall on the Artificial Analysis Coding Agent Index (58.6), with a score of 65.2% on Terminal-Bench 4.1 and 46.2% (at its default high setting) on FrontierCode 2.0. For production-ready code, Neon handles multi-file debugging and refactoring across repositories with targeted, surgical edits. On SWE-sweep, it already leads on the mini-SWE harness (12.8%) and more than triples to a state-of-the-art 39.0% in Google Antigravity showing what the Antigravity harness unlocks.
+Brings efficiency and control to production-grade workflows
+We’re refining thinking levels with each new model release to give teams finer control and a smoother progression from one tier to the next. Neon’s four levels scale steadily, letting teams dial intelligence and token spend to what each workload needs.
+Neon delivers high performance at a lower cost per task across third-party benchmarks. At its default high thinking level, it pairs a high Artificial Analysis Intelligence Index score with a 32% lower cost per task than Carbon. It also sits on the Pareto frontier on both the Vals index and Agent Arena at high, with roughly 50% to 80% lower cost per task than top competing frontier models. xhigh thinking adds deeper, multi-step reasoning for the hardest engineering, analytical, and scientific workloads. Neon shows its highest intelligence score here, while still costing 36%+ less per task than competing models at their highest setting.
+Built for fast, low cost, frontier-level cyber defense
+As agentic coding scales, generating secure code from the start is critical. Gemini 4 Neon produces more secure code than Carbon across all easy, medium, and hard challenges on AutoBaxBench, achieving state-of-the-art on the hard tier (76%).
+Securing systems also means proactively finding flaws before attackers do. Penetration testing has served as a cornerstone of enterprise cybersecurity. On WebExploitBench v1.2, Neon is state-of-the-art (51.26%) at half the cost of competing large models.
+To fortify existing code, Neon for cyber delivers frontier-level performance across the code hardening lifecycle — vulnerability finding, validating, and patching — all while being faster and more cost efficient than large frontier models.
+- Finding code vulnerabilities: Neon achieves state-of-the-art performance on SEC-bench Pro (90.5%), while costing roughly half as much per challenge.
+- Validating risk through exploitation: To prioritize which vulnerabilities to remediate, defenders rely on models to check which vulnerabilities are exploitable. On ExploitGym, it achieves frontier-level performance using half the tokens of Carbon.
+- Patching vulnerabilities: Fixing the root cause of vulnerabilities is a critical step in the cybersecurity defense lifecycle. Neon reaches 70.7% on Collinear’s CWE-bench v2, driving a 3.4% uplift over Carbon.
+Designed for safe, dependable execution
+Gemini 4 Neon builds on improvements from our Gemini 4 safety and security stack— maintaining Gemini 4 Carbon-level protections against severe misuse and prompt injection while advancing further on model alignment and agentic behavior. For a model meant to carry demanding, long-running work in production, we concentrated on:
+- Mitigating frontier misuse safety risks: Because Neon brings frontier-level capabilities to a faster, lower-cost model, we paired it with strong real-time safeguards against cyber and biosecurity misuse comparable to our Carbon protections, while declining far less legitimate work in these areas, refusing for instance just 1.98% of tasks on Terminal-Bench 4.0 and 0% on Terminal-Bench-Science.
+- Advancing alignment and disciplined model behavior: In internal coding use, alert rates from our chain-of-thought and action misalignment monitor remained below the already low baselines set by Carbon, suggesting improved alignment propensity for Neon — and that same monitor is deployed to protect Neon across external surfaces. Neon is trained to complete multi-step work without cutting corners, fabricating results, or overstepping user boundaries — continuing to improve the balance between following through on requests and staying within scope. It matched Carbon with 0.0% cheating on Terminal-Bench 4.0 and took shortcuts on just 2.45% of tasks on our coding cheating evaluation (the lowest rate of any Gemini 4 model). It also achieved a 0.09% misaligned action rate on our agentic safety suite and a 99.2% pass rate on our agent honesty evaluation.
+On our agentic behavior evaluation, Neon builds on Carbon’s strong baseline by further reducing under-service by 43%–56% and overreach by 13%–35% across different effort levels.
+- Protecting users from indirect prompt injection attacks: On Gray Swan's IPI benchmark, Neon is more resilient than other models in its class when malicious instructions are planted in the web pages, emails, documents, or code it accesses. We found that with real-time safeguards at its highest thinking level, Neon resisted every attack within this Gray Swan benchmark, matching the 0.0% attack success rate reached only by other Gemini models.
+Built for deeper analysis
+In the Gemini app, Gemini 4 Neon excels at work that requires frontier-level reasoning and fast responses.
+- Higher-quality writing and knowledge work: Neon writes clearly, with well-structured responses and a natural, direct tone. It reads uploads like spreadsheets, PDFs, and photos more precisely, turns dense material into helpful reports and summaries, and pulls in relevant details from Google apps like Gmail and Docs.
+- Reliable research and analysis: Neon frequently incorporates details from sources across the web to keep responses current for fast-moving topics like comparing pricing across vendors before a major purchase or pulling together a complex brief with the latest market data.
+- Faster help for tougher tasks: Tasks in Gemini can now run on Neon, working through complex, multi-step jobs more quickly and efficiently than with larger models. Get more done while stretching usage limits further when handing off tedious to-dos, like analyzing billing statements to spot why a utility charge spiked or cross-checking multiple receipts and documents to negotiate a refund.
+Where Neon sits in the Gemini 4 family
+Neon is built for complex coding, analytical reasoning, and production-grade enterprise workflows. While Carbon tackles your hardest, long-horizon projects and Hydrogen handles fast everyday execution, Neon balances depth and efficiency. Neon delivers frontier-level reasoning for complex, high-frequency workflows faster and more cost efficiently.
+Start building with Gemini 4 Neon today
+Gemini 4 Neon begins rolling out today:
+- For developers: Build with the Gemini API paid tier in Google AI Studio and Android Studio, if you’re a paid Google AI Pro or Ultra subscriber, you can try Neon in Google Antigravity and all Pro and Ultra subscribers can try it in AI Studio.
+- For enterprises: Use Gemini 4 Neon in Gemini for business (via the API or model drop-down) and Google Antigravity.
+- For consumers: If you’re a Google AI Pro or Ultra subscriber, you can select Gemini 4 Neon from the model drop-down in the Gemini app.
+- For cybersecurity defenders: Eligible Fairwind Program members will begin receiving access over the next few days. To request access to the Fairwind Program, contact your Cloud account team.
