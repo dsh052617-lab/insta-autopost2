@@ -1,27 +1,80 @@
-URL: https://www.yna.co.kr/view/AKR20261128032500003
-SOURCE: 연합뉴스 (press)
-PUBLISHED: 2026-11-29
+URL: https://artificialanalysis.ai/models/gpt-6-2-astra
+SOURCE: Artificial Analysis (press)
+PUBLISHED: 2026-11-17
 
-공시가 상승에 종부세 1주택자 23만명
-강남·송파 보유세 40%↑, 강북도 첫 부과
-전문가 "전월세 전가·급매물 출현 가능"
-전체 내용을 이해하기 위해서는 기사 본문과 함께 읽어야 합니다.
-(서울=연합뉴스) 오예진 기자 = 올해 공동주택 공시가격 상승으로 종부세 고지서를 받아 든 집주인들이 급증하면서 시장 곳곳에서 당혹감이 터져 나오고 있다.
-전문가들은 세 부담이 높은 지역을 중심으로 급매물이 출현하거나 종부세 부담이 전월세 비용 상승으로 전가되는 현상이 나타날 수 있다고 전망했다.
-29일 재정경제부와 부동산 업계에 따르면 올해 종부세 고지 대상 중 1세대 1주택자는 23만1천명으로 지난해 대비 작년보다 53.0%(8만명) 늘었다.
-고지세액 총액은 118.0%(1천981억원) 급증한 3천660억원으로 나타났다.
-부부가 실거주 1주택을 공동명의로 소유해 기본공제(각 9억원)를 받다 이번에 고지서를 처음 받았거나 세액이 급증한 사례도 나타났다.
-서울 서초구 서초동의 아파트 1채를 보유한 40대 직장인 A씨는 "종부세를 피하려고 공동명의로 매수했는데 올해 공시가격이 오르면서 종부세 고지서가 왔다"면서 "납부 기한 한 달조차도 촉박한 생각이 들 정도로 가계 부담이 느껴진다"고 밝혔다.
-반포 아파트에 실거주 중인 B씨 부부는 각자 내야 할 종부세가 지난해보다 두 배 올랐다.
-B씨는 "투기를 하는 것도 아닌 1주택자에게 이렇게까지 세금을 부과한다는 것에 깜짝 놀랐고 입주민 단체 대화방에서도 불만이 많다"고 전했다.
- 부동산 세금 계산 서비스 셀리몬의 시뮬레이션에 따르면 종부세 급등에 따라 강남·송파의 주요 아파트 보유세는 40%가량 증가한 것으로 나타났다.
-강북권 등에서는 처음으로 종부세 부과 대상이 된 사례도 이어졌다.
-양천구 신정동 목동힐스테이트 84㎡ 공시가격은 지난해 11억2천400만원에서 올해 13억7천700만원으로 올라 종부세(44만9천원)를 처음으로 내게 됐다.
-영등포 당산래미안 4차(44만2천원)와 강동 래미안힐스테이트고덕(35만7천원)도 마찬가지 사례다.
-강동구에서 공인중개사무실을 운영 중인 정모씨는 "종부세 부과로 인한 당장의 움직임은 없지만 다주택자가 전세를 올리면 기존 세입자는 갈 곳을 더 찾기 어려워질 것"이라고 말했다.
-전문가들은 다주택자가 종부세 상승 부담을 전세 보증금이나 월세로 전가하는 현상과 함께 세 부담으로 인한 매물 출회 가능성이 있다고 내다봤다.
-윤지해 부동산 평론가는 "공시가격 현실화율은 동결했지만 공정시장가액 비율 등 조정 가능성에 대비해 세금 부담이 있는 매물들이 늘어날 것이고, 임대인들이 조세 부담을 전월세나 매도가에 전가할 수 있다"고 진단했다.
-박원갑 KB국민은행 부동산수석전문위원은 "강남은 전월세 비용 전가에 더해 고령자 등 현금 여력이 부족한 층을 중심으로 주거 규모를 줄이려는 움직임 속에서 급매물이 나올 가능성이 있다"고 분석했다.
- 이어 "보유세나 양도세 등 국회에 계류된 세법 개정안 처리 방향에 따라 시장에 2차 충격이 올 수도 있다"고 내다봤다.
- ohyes@yna.co.kr
-제보는 카카오톡 okjebo <저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지> 2026년11월29일 06시13분 송고
+GPT-6.2 Astra: Intelligence, Performance & Price Analysis
+Model summary
+GPT-6.2 Astra (Max) is amongst the leading models in intelligence, but particularly expensive when comparing to other models of similar price. It's also slower than average per task and somewhat verbose. The model supports text and image input, outputs text, and has a 1M tokens context window.
+GPT-6.2 Astra (Max) scores 62 on the Artificial Analysis Intelligence Index, placing it well above average among comparable models (median: 44). When evaluating the Intelligence Index, it generated 65.8M tokens, which is somewhat verbose in comparison to the median of 65.4M.
+Pricing for GPT-6.2 Astra (Max) is $8.00 per 1M input tokens (expensive, median: $2.00) and $40.00 per 1M output tokens (expensive, median: $10.00). On average, it costs $4.00 per task to evaluate GPT-6.2 Astra (Max) on the Intelligence Index.
+At 17.0 minutes per Intelligence Index task, GPT-6.2 Astra (Max) is slower than average compared with the median of 12.1 minutes for comparable models (lower is better).
+| Reasoning | Yes | 
+|---|---|
+| Default effort | medium | 
+| Input modality | Supports: text and image | 
+| Output modality | Supports: text | 
+| Context window | 1M ~1500 A4 pages of size 12 Arial font | 
+Metrics are compared against models of the same class:
+- Non-reasoning models → compared only with other non-reasoning models
+- Reasoning models → compared across both reasoning and non-reasoning
+- Open weights models → compared only with other open weights models of the same size class:
+- Tiny: ≤4B parameters
+- Small: 4B–40B parameters
+- Medium: 40B–150B parameters
+- Large: >150B parameters
+- Proprietary models → compared across proprietary and open weights models of the same price range, using a blended 3:1 input/output price ratio:
+- <$0.15 per 1M tokens
+- $0.15–$1 per 1M tokens
+- >$1 per 1M tokens
+Intelligence
+Artificial Analysis Intelligence Index by Open Weights / Proprietary
+Intelligence Index vs. Cost per Task
+Capability Indexes
+Incorporates 5 evaluations: AA-Briefcase v1.1, AA-Omniscience v1.1, HLE-Diamond, AutomationBench-AA, and GDP.pdf · Higher is better
+Incorporates 4 evaluations: AutomationBench-AA, AA-Briefcase v1.1, AA-Omniscience v1.1, and GDP.pdf · Higher is better
+Incorporates 5 evaluations: AA-Omniscience v1.1, AA-Briefcase v1.1, HLE-Diamond, GDP.pdf, and AutomationBench-AA · Higher is better
+Incorporates 5 evaluations: AA-Omniscience v1.1, AA-Briefcase v1.1, MLCR-AA, AutomationBench-AA, and HLE-Diamond · Higher is better
+Incorporates 7 evaluations: AA-Omniscience v1.1, CritPt v2 (Hard Subset), Terminal-Bench-Science 0.1, HLE-Diamond, Terminal-Bench 4.1, FrontierCode-AA 2.0, and AA-Briefcase v1.1 · Higher is better
+Evaluations
+AA-PersonalityBench
+Personality Indexes
+Cost
+Cost per Intelligence Index Task
+Cost to Run Artificial Analysis Intelligence Index
+Pricing: Cache Hit, Input, and Output
+Performance
+Measured by time per task (minutes), output speed (tokens per second), time to first answer token and time to first token (seconds)
+Time per Intelligence Index Task
+Output Speed
+Time to First Answer Token
+Token Use
+Output Tokens per Intelligence Index Task
+Context Window
+Context Window
+Further details
+|  |  |  |  |  |  |  |  | Weights |  | 
+|---|---|---|---|---|---|---|---|---|---|
+|  | OpenAI | 62 | - | 1M | $5.88 | 17.0 | 40 | Not available |  | 
+|  | OpenAI | 62 | - | 1M | $5.88 | 9.1 | 41 | Not available |  | 
+|  | OpenAI | 60 | - | 1M | $5.88 | 7.4 | 40 | Not available |  | 
+|  | OpenAI | 57 | - | 1M | $5.88 | 5.6 | 39 | Not available |  | 
+|  | OpenAI | 46 | - | 1M | $5.88 | 2.3 | 38 | Not available |  | 
+Frequently Asked Questions
+Common questions about GPT-6.2 Astra
+GPT-6.2 Astra was released on November 17, 2026.
+GPT-6.2 Astra was created by OpenAI.
+GPT-6.2 Astra has 5 effort levels: max, xhigh, high, medium, and low. GPT-6.2 Astra scores 62 (max), 62 (xhigh), 60 (high), 57 (medium), and 46 (low) on the Artificial Analysis Intelligence Index. GPT-6.2 Astra (Max) is well above average among other models in a similar price tier (median: 44).
+GPT-6.2 Astra takes 17.0 minutes (max), 9.1 minutes (xhigh), 7.4 minutes (high), 5.6 minutes (medium), and 2.3 minutes (low) per Intelligence Index task (based on OpenAI's API; lower is better). GPT-6.2 Astra (Max) is slower than average compared to other models in a similar price tier (median: 12.1 minutes).
+GPT-6.2 Astra has a time to first answer token of 188.56s (max), 59.61s (xhigh), 26.72s (high), 4.69s (medium), and 2.98s (low) (based on OpenAI's API). GPT-6.2 Astra (Max)'s time to first answer token is at the higher end compared to other models in a similar price tier (median: 13.00s).
+GPT-6.2 Astra costs $8.00 per 1M input tokens (at the higher end, median: $2.00) and $40.00 per 1M output tokens (at the higher end, median: $10.00), based on OpenAI's API.
+GPT-6.2 Astra costs $8.00 per 1M input tokens and $40.00 per 1M output tokens (based on OpenAI's API). For a blended rate (7:2:1 cache hit/input/output ratio), this is $5.88 per 1M tokens. Pricing may vary by provider. Compare provider pricing
+When evaluated on the Intelligence Index, GPT-6.2 Astra generated 65.8M output tokens (max), 27.1M output tokens (xhigh), 20M output tokens (high), 12.4M output tokens (medium), and 6.31M output tokens (low). GPT-6.2 Astra (Max)'s output token count is better than average compared to other models in a similar price tier (median: 65.4M).
+Yes, GPT-6.2 Astra is a reasoning model. It uses extended thinking or chain-of-thought reasoning to work through complex problems before providing an answer.
+GPT-6.2 Astra supports text and image input.
+GPT-6.2 Astra supports text output.
+Yes, GPT-6.2 Astra supports image input and can analyze, describe, and answer questions about images.
+Yes, GPT-6.2 Astra is multimodal. It can process text and image input and generate text output.
+GPT-6.2 Astra has a context window of 1M tokens. This determines how much text and conversation history the model can process in a single request.
+No, GPT-6.2 Astra is proprietary. The model weights are not publicly available.
+GPT-6.2 Astra is a proprietary model and OpenAI has not disclosed the model size or parameter count.
+GPT-6.2 Astra achieves a score of 62 (max), 62 (xhigh), 60 (high), 57 (medium), and 46 (low) on the Artificial Analysis Intelligence Index. This composite benchmark evaluates models across knowledge work, coding, science, and general knowledge.

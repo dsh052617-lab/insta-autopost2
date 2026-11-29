@@ -1,14 +1,79 @@
-URL: https://www.fnnews.com/news/202611261413390400
-SOURCE: 파이낸셜뉴스 (press)
-PUBLISHED: 2026-11-26
+URL: https://artificialanalysis.ai/models/gemini-4-neon
+SOURCE: Artificial Analysis (press)
+PUBLISHED: 2026-11-18
 
-[파이낸셜뉴스] 올해 종합부동산세 납부대상이 전년보다 30% 늘어 80만명을 넘었다. 주택분 종부세 고지인원은 70만명을 웃돌았고, 개인 1인당 평균세액은 200만원에 육박했다. 과세인원 10명 가운데 6명이 서울에 몰렸다.
-26일 재정경제부에 따르면 주택과 토지를 합한 올해 전체 종부세 고지인원은 전년 대비 30.0%(18만8000명) 증가한 81만7000명이다. 고지세액은 전년 대비 13.7%(7000억원) 늘어난 6조원이었다.
-종부세 제도에 큰 변화가 없었던 점을 감안하면 서울 등 수도권을 중심으로 한 공동주택 공시가격 상승(9.13%)과 토지 공시지가 상승(3.35%)이 영향을 미친 것으로 보인다. 올해 서울 공동주택 공시가격 상승률은 18.60%에 달했다.
-종부세 증가는 주택분 과세가 주도했다. 주택분 고지인원은 72만6000명으로 전년 대비 34.5%(18만7000명) 늘었다. 세액은 2조3000억원으로 전년 대비 35.3%(6000억원) 증가했다.
-주택분 종부세를 내는 개인은 66만9000명, 세액은 1조3000억원이었다. 전년 대비 각각 39.1%, 72.7% 늘었다. 이 가운데 1세대 1주택자 고지인원은 23만1000명으로 53.0%(8만명) 증가했다. 세액은 3660억원으로 전년 대비 118.0%(1981억원) 늘었다.
-다주택자 고지인원은 43만8000명으로 전년 대비 32.8%(10만8000명), 세액은 9670억원으로 60.1%(3631억원)가 각각 증가했다. 법인의 주택분 종부세 고지인원은 5만8000명으로 2.5%(1474명) 줄었으나 세액은 1조원으로 4.6%(437억원) 늘었다.
-주택가액이 클수록 세부담 증가 폭도 컸다. 과세표준 25억원 초과 구간의 고지인원은 9000명으로 121.7%, 세액은 3288억원으로 96.3% 늘었다. 과세표준 3억원 이하 구간은 인원이 26.9%, 세액이 37.1% 늘어난데 그쳤다. 다만 과표 3억원 이하 고지인원은 37만7000명으로 개인 주택분 고지인원의 절반 이상(56.4%)을 차지했다. 개인 1인당 평균세액은 지난해 대비 24.1%(38만8000원) 늘어난 199만4000원이었다.
-지역별로 보면 공시가격이 가장 많이 오른 서울의 고지인원이 45만9000명으로 40.1% 늘어 증가율이 가장 높았다. 경기(36.8%)와 세종(26.3%)이 뒤를 이었다. 서울은 전체 주택분 고지인원의 63.2%를 차지했다.
-토지분 종부세 고지인원은 11만3000명으로 전년 대비 3.4%(4000명) 늘었다. 세액은 3조7000억원으로 3.4%(1000억원) 증가했다.
-[email protected] 서영준 기자
+Gemini 4 Neon: Intelligence, Performance & Price Analysis
+Model summary
+Gemini 4 Neon (Xhigh) is amongst the leading models in intelligence, but somewhat expensive when comparing to other models of similar price. It's also notably slow per task and very verbose. The model supports text, image, speech, and video input, outputs text, and has a 1M tokens context window.
+Gemini 4 Neon (Xhigh) scores 62 on the Artificial Analysis Intelligence Index, placing it well above average among comparable models (median: 44). When evaluating the Intelligence Index, it generated 283M tokens, which is very verbose in comparison to the median of 65.4M.
+Pricing for Gemini 4 Neon (Xhigh) is $3.00 per 1M input tokens (somewhat expensive, median: $2.00) and $15.00 per 1M output tokens (somewhat expensive, median: $10.00). On average, it costs $6.44 per task to evaluate Gemini 4 Neon (Xhigh) on the Intelligence Index.
+At 25.1 minutes per Intelligence Index task, Gemini 4 Neon (Xhigh) is notably slow compared with the median of 12.1 minutes for comparable models (lower is better).
+| Reasoning | Yes | 
+|---|---|
+| Default effort | high | 
+| Input modality | Supports: text, image, speech, and video | 
+| Output modality | Supports: text | 
+| Context window | 1M ~1500 A4 pages of size 12 Arial font | 
+Metrics are compared against models of the same class:
+- Non-reasoning models → compared only with other non-reasoning models
+- Reasoning models → compared across both reasoning and non-reasoning
+- Open weights models → compared only with other open weights models of the same size class:
+- Tiny: ≤4B parameters
+- Small: 4B–40B parameters
+- Medium: 40B–150B parameters
+- Large: >150B parameters
+- Proprietary models → compared across proprietary and open weights models of the same price range, using a blended 3:1 input/output price ratio:
+- <$0.15 per 1M tokens
+- $0.15–$1 per 1M tokens
+- >$1 per 1M tokens
+Intelligence
+Artificial Analysis Intelligence Index by Open Weights / Proprietary
+Intelligence Index vs. Cost per Task
+Capability Indexes
+Incorporates 5 evaluations: AA-Briefcase v1.1, AA-Omniscience v1.1, HLE-Diamond, AutomationBench-AA, and GDP.pdf · Higher is better
+Incorporates 4 evaluations: AutomationBench-AA, AA-Briefcase v1.1, AA-Omniscience v1.1, and GDP.pdf · Higher is better
+Incorporates 5 evaluations: AA-Omniscience v1.1, AA-Briefcase v1.1, HLE-Diamond, GDP.pdf, and AutomationBench-AA · Higher is better
+Incorporates 5 evaluations: AA-Omniscience v1.1, AA-Briefcase v1.1, MLCR-AA, AutomationBench-AA, and HLE-Diamond · Higher is better
+Incorporates 7 evaluations: AA-Omniscience v1.1, CritPt v2 (Hard Subset), Terminal-Bench-Science 0.1, HLE-Diamond, Terminal-Bench 4.1, FrontierCode-AA 2.0, and AA-Briefcase v1.1 · Higher is better
+Evaluations
+AA-PersonalityBench
+Personality Indexes
+Cost
+Cost per Intelligence Index Task
+Cost to Run Artificial Analysis Intelligence Index
+Pricing: Cache Hit, Input, and Output
+Performance
+Measured by time per task (minutes), output speed (tokens per second), time to first answer token and time to first token (seconds)
+Time per Intelligence Index Task
+Output Speed
+Time to First Answer Token
+Token Use
+Output Tokens per Intelligence Index Task
+Context Window
+Context Window
+Further details
+|  |  |  |  |  |  |  |  | Weights |  | 
+|---|---|---|---|---|---|---|---|---|---|
+|  | Google | 62 | - | 1M | $2.21 | 25.1 | 94 | Not available |  | 
+|  | Google | 60 | - | 1M | $2.21 | 15.5 | 97 | Not available |  | 
+|  | Google | 55 | - | 1M | $2.21 | 8.8 | 94 | Not available |  | 
+|  | Google | 44 | - | 1M | $2.21 | 3.8 | 97 | Not available |  | 
+Frequently Asked Questions
+Common questions about Gemini 4 Neon
+Gemini 4 Neon was released on November 18, 2026.
+Gemini 4 Neon was created by Google.
+Gemini 4 Neon has 4 effort levels: xhigh, high, medium, and low. Gemini 4 Neon scores 62 (xhigh), 60 (high), 55 (medium), and 44 (low) on the Artificial Analysis Intelligence Index. Gemini 4 Neon (Xhigh) is well above average among other models in a similar price tier (median: 44).
+Gemini 4 Neon takes 25.1 minutes (xhigh), 15.5 minutes (high), 8.8 minutes (medium), and 3.8 minutes (low) per Intelligence Index task (based on Google's API; lower is better). Gemini 4 Neon (Xhigh) is among the slowest compared to other models in a similar price tier (median: 12.1 minutes).
+Gemini 4 Neon has a time to first answer token of 64.69s (xhigh), 32.63s (high), 26.21s (medium), and 17.62s (low) (based on Google's API). Gemini 4 Neon (Xhigh)'s time to first answer token is at the higher end compared to other models in a similar price tier (median: 13.00s).
+Gemini 4 Neon costs $3.00 per 1M input tokens (somewhat higher than average, median: $2.00) and $15.00 per 1M output tokens (somewhat higher than average, median: $10.00), based on Google's API.
+Gemini 4 Neon costs $3.00 per 1M input tokens and $15.00 per 1M output tokens (based on Google's API). For a blended rate (7:2:1 cache hit/input/output ratio), this is $2.21 per 1M tokens. Pricing may vary by provider. Compare provider pricing
+When evaluated on the Intelligence Index, Gemini 4 Neon generated 283M output tokens (xhigh), 123M output tokens (high), 62.9M output tokens (medium), and 28.3M output tokens (low). Gemini 4 Neon (Xhigh)'s output token count is at the higher end compared to other models in a similar price tier (median: 65.4M).
+Yes, Gemini 4 Neon is a reasoning model. It uses extended thinking or chain-of-thought reasoning to work through complex problems before providing an answer.
+Gemini 4 Neon supports text, image, speech, and video input.
+Gemini 4 Neon supports text output.
+Yes, Gemini 4 Neon supports image input and can analyze, describe, and answer questions about images.
+Yes, Gemini 4 Neon is multimodal. It can process text, image, speech, and video input and generate text output.
+Gemini 4 Neon has a context window of 1M tokens. This determines how much text and conversation history the model can process in a single request.
+No, Gemini 4 Neon is proprietary. The model weights are not publicly available.
+Gemini 4 Neon is a proprietary model and Google has not disclosed the model size or parameter count.
+Gemini 4 Neon achieves a score of 62 (xhigh), 60 (high), 55 (medium), and 44 (low) on the Artificial Analysis Intelligence Index. This composite benchmark evaluates models across knowledge work, coding, science, and general knowledge.
