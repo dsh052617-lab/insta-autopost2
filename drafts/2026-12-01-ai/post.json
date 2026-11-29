@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-01",
+  "topic": "ai",
+  "version": 1,
+  "post": {
+    "cover_kicker": "AI 모델 비교",
+    "cover_title": "AI 3사 대표 모델\n점수·가성비 비교",
+    "cover_subtitle": "Opus 5.5 · GPT-6.2 Astra · Gemini 4 Neon",
+    "slides": [
+      {
+        "heading": "무엇을 비교하나",
+        "highlight": "",
+        "points": [
+          "**Opus 5.5** (Claude) · Claude Pro에 포함",
+          "**GPT-6.2 Astra** (ChatGPT) · Plus의 Work·Codex에서",
+          "**Gemini 4 Neon** (Gemini) · Google AI Pro에 포함"
+        ],
+        "terms": [
+          {
+            "term": "Artificial Analysis",
+            "meaning": "AI 모델을 같은 조건으로 시험하는 독립 평가 기관"
+          },
+          {
+            "term": "Intelligence Index",
+            "meaning": "여러 시험을 묶어 낸 종합 점수"
+          }
+        ]
+      },
+      {
+        "heading": "종합 점수는 거의 비슷",
+        "highlight": "",
+        "points": [
+          "세 모델 모두 **59~62점**, 차이는 3점 이내예요"
+        ],
+        "terms": [],
+        "chart": {
+          "title": "독립 평가 종합 점수",
+          "unit": "점",
+          "note": "Artificial Analysis · 최고 추론 설정 기준",
+          "items": [
+            {
+              "label": "GPT-6.2 Astra (ChatGPT)",
+              "value": "62",
+              "num": 62.0
+            },
+            {
+              "label": "Gemini 4 Neon (Gemini)",
+              "value": "62",
+              "num": 62.0
+            },
+            {
+              "label": "Opus 5.5 (Claude)",
+              "value": "59",
+              "num": 59.0
+            }
+          ]
+        }
+      },
+      {
+        "heading": "가성비는 크게 갈려요",
+        "highlight": "",
+        "points": [
+          "같은 시험 1문제에 **4.00~10.04달러**, 두 배 넘게 차이"
+        ],
+        "terms": [
+          {
+            "term": "문제당 비용",
+            "meaning": "API로 시험 1문제를 풀 때 든 평균 비용"
+          }
+        ],
+        "chart": {
+          "title": "시험 1문제당 평균 비용(API 기준)",
+          "unit": "달러",
+          "note": "Artificial Analysis · 낮을수록 저렴",
+          "items": [
+            {
+              "label": "GPT-6.2 Astra (ChatGPT)",
+              "value": "4.00",
+              "num": 4.0
+            },
+            {
+              "label": "Gemini 4 Neon (Gemini)",
+              "value": "6.44",
+              "num": 6.44
+            },
+            {
+              "label": "Opus 5.5 (Claude)",
+              "value": "10.04",
+              "num": 10.04
+            }
+          ]
+        }
+      },
+      {
+        "heading": "왜 이런 차이가 날까",
+        "highlight": "",
+        "points": [
+          "Astra는 토큰 단가가 가장 비싸요(**8·40달러**)",
+          "대신 답을 짧게 써서 토큰을 **65.8M**만 썼어요",
+          "Neon **283M**, Opus **218M**으로 훨씬 길게 썼어요"
+        ],
+        "terms": [
+          {
+            "term": "토큰",
+            "meaning": "AI가 글을 읽고 쓰는 단위, 많이 쓸수록 비용이 늘어요"
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "종합 점수는 59~62점으로 비슷",
+      "문제당 비용은 Astra가 가장 낮아",
+      "시험 점수는 한 단면, 직접 써보고 고르기"
+    ],
+    "question": "여러분은 어떤 AI를 가장 자주 쓰시나요?",
+    "caption": "Claude, ChatGPT, Gemini의 최신 대표 모델을 독립 평가 기관 Artificial Analysis의 같은 시험 결과로 비교했어요.\n\n종합 점수(Intelligence Index)는 GPT-6.2 Astra와 Gemini 4 Neon이 62점, Claude Opus 5.5가 59점으로 거의 비슷해요. 차이는 비용에서 났어요. 같은 시험 1문제를 푸는 데 든 평균 비용은 Astra 4.00달러, Neon 6.44달러, Opus 10.04달러였어요. Astra는 토큰 단가가 가장 비싸지만 답을 짧게 써서 전체 비용이 가장 적었어요.\n\n세 모델 모두 개인용 유료 요금제에서 쓸 수 있어요. 다만 GPT-6.2 Astra는 ChatGPT의 Work와 Codex 화면에서 제공돼요. 시험 점수는 한 단면이라 실제 사용감과 다를 수 있으니, 자주 하는 작업으로 직접 비교해 보세요.",
+    "hashtags": [
+      "AGI시대경제",
+      "AI비교",
+      "Claude",
+      "ChatGPT",
+      "Gemini",
+      "AI가성비",
+      "생성형AI"
+    ],
+    "needs_disclaimer": true,
+    "claims": [
+      {
+        "claim": "Astra 종합 62",
+        "source": 1,
+        "evidence": "GPT-6.2 Astra (Max) scores 62 on the Artificial Analysis Intelligence Index"
+      },
+      {
+        "claim": "Astra 문제당 4.00달러",
+        "source": 1,
+        "evidence": "On average, it costs $4.00 per task to evaluate GPT-6.2 Astra (Max) on the Intelligence Index"
+      },
+      {
+        "claim": "Astra 토큰 단가 8·40달러",
+        "source": 1,
+        "evidence": "Pricing for GPT-6.2 Astra (Max) is $8.00 per 1M input tokens (expensive, median: $2.00) and $40.00 per 1M output tokens"
+      },
+      {
+        "claim": "Astra 65.8M 토큰",
+        "source": 1,
+        "evidence": "it generated 65.8M tokens"
+      },
+      {
+        "claim": "Neon 종합 62",
+        "source": 2,
+        "evidence": "Gemini 4 Neon (Xhigh) scores 62 on the Artificial Analysis Intelligence Index"
+      },
+      {
+        "claim": "Neon 문제당 6.44달러",
+        "source": 2,
+        "evidence": "On average, it costs $6.44 per task to evaluate Gemini 4 Neon (Xhigh) on the Intelligence Index"
+      },
+      {
+        "claim": "Neon 283M 토큰",
+        "source": 2,
+        "evidence": "it generated 283M tokens"
+      },
+      {
+        "claim": "Opus 종합 59",
+        "source": 3,
+        "evidence": "Claude Opus 5.5 (Max, Default Fallback) scores 59 on the Artificial Analysis Intelligence Index"
+      },
+      {
+        "claim": "Opus 문제당 10.04달러",
+        "source": 3,
+        "evidence": "On average, it costs $10.04 per task to evaluate Claude Opus 5.5 (Max, Default Fallback) on the Intelligence Index"
+      },
+      {
+        "claim": "Opus 218M 토큰",
+        "source": 3,
+        "evidence": "it generated 218M tokens"
+      },
+      {
+        "claim": "Astra는 Plus의 Work·Codex에서",
+        "source": 4,
+        "evidence": "GPT-6.2 Astra and Sol are available to all Plus, Pro, Enterprise, and Edu users in ChatGPT Work and Codex"
+      },
+      {
+        "claim": "Neon은 Google AI Pro 구독자 제미나이 앱에서",
+        "source": 5,
+        "evidence": "프로 및 울트라 구독자를 위한 제미나이 앱(Gemini app)에 순차 제공됩니다"
+      },
+      {
+        "claim": "Opus는 Claude Pro에 포함",
+        "source": 6,
+        "evidence": "| Opus | 아니요 | 예 | 예 | 예 |"
+      }
+    ]
+  },
+  "kind": "compare",
+  "custom": false,
+  "request": "AI 3사 대표 모델 점수·가성비 비교",
+  "sources": [
+    {
+      "title": "GPT-6.2 Astra Models - Intelligence, Performance & Price Comparison",
+      "url": "https://artificialanalysis.ai/models/gpt-6-2-astra",
+      "source": "Artificial Analysis",
+      "published": "2026-11-17",
+      "tier": "press"
+    },
+    {
+      "title": "Gemini 4 Neon Models - Intelligence, Performance & Price Comparison",
+      "url": "https://artificialanalysis.ai/models/gemini-4-neon",
+      "source": "Artificial Analysis",
+      "published": "2026-11-18",
+      "tier": "press"
+    },
+    {
+      "title": "Claude Opus 5.5 Models - Intelligence, Performance & Price Comparison",
+      "url": "https://artificialanalysis.ai/models/claude-opus-5-5",
+      "source": "Artificial Analysis",
+      "published": "2026-09-22",
+      "tier": "press"
+    },
+    {
+      "title": "Introducing GPT-6.2 Astra and Sol",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "source": "OpenAI",
+      "published": "2026-04-09",
+      "tier": "official"
+    },
+    {
+      "title": "‘제미나이 4 네온(Neon)’을 소개합니다",
+      "url": "https://blog.google/intl/ko-kr/company-news/technology/introducing-gemini-4-neon-kr/",
+      "source": "Google",
+      "published": "2026-11-18",
+      "tier": "official"
+    },
+    {
+      "title": "플랜 및 요금제",
+      "url": "https://claude.com/ko/pricing",
+      "source": "Anthropic(Claude)",
+      "published": "2026-11-18",
+      "tier": "official"
+    }
+  ],
+  "story": {
+    "reason": "운영자 요청: 3사 최신 대표 모델(Claude Opus 5.5 · GPT-6.2 Astra · Gemini 4 Neon)을 같은 독립 평가 기준으로 비교하고, 문제당 비용으로 가성비까지 보여주는 카드.",
+    "angle": "독립 평가 종합 점수는 거의 비슷하지만, 같은 시험을 푸는 데 드는 비용은 2.5배까지 차이 난다는 점을 중심으로.",
+    "category": "기술·모델"
+  },
+  "verification": {
+    "passed": true,
+    "problems": [],
+    "verified": [
+      {
+        "claim": "Astra 종합 62",
+        "source": 1
+      },
+      {
+        "claim": "Astra 문제당 4.00달러",
+        "source": 1
+      },
+      {
+        "claim": "Astra 토큰 단가 8·40달러",
+        "source": 1
+      },
+      {
+        "claim": "Astra 65.8M 토큰",
+        "source": 1
+      },
+      {
+        "claim": "Neon 종합 62",
+        "source": 2
+      },
+      {
+        "claim": "Neon 문제당 6.44달러",
+        "source": 2
+      },
+      {
+        "claim": "Neon 283M 토큰",
+        "source": 2
+      },
+      {
+        "claim": "Opus 종합 59",
+        "source": 3
+      },
+      {
+        "claim": "Opus 문제당 10.04달러",
+        "source": 3
+      },
+      {
+        "claim": "Opus 218M 토큰",
+        "source": 3
+      },
+      {
+        "claim": "Astra는 Plus의 Work·Codex에서",
+        "source": 4
+      },
+      {
+        "claim": "Neon은 Google AI Pro 구독자 제미나이 앱에서",
+        "source": 5
+      },
+      {
+        "claim": "Opus는 Claude Pro에 포함",
+        "source": 6
+      }
+    ]
+  }
+}
