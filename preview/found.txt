@@ -1,10 +1,20 @@
-## 아마존 디카트
-## 엔비디아 블랙웰 상하이
-heraldcorp.com  https://biz.heraldcorp.com/article/10953454?ref=naver
-chosun.com  https://it.chosun.com/
-chosun.com  https://it.chosun.com/news/articleView.html?idxno=3000000002099
-sbs.co.kr  https://biz.sbs.co.kr/article_hub/20000349609?division=NAVER
-ytn.co.kr  https://www.ytn.co.kr/_ln/0102_202611300810487550
-imbc.com  https://imnews.imbc.com/replay/2026/nwtoday/article/6869580_37012.html
-## 앤트로픽 클로드 사보타주
-## 구글 HBM 직접 구매
+## 인공지능 정부 발표
+sedaily.com  https://www.sedaily.com/article/20120536?ref=naver
+## AI 일자리
+newsis.com  https://www.newsis.com/view/NISX20261130_0003888359
+newsis.com  https://www.newsis.com/view/NISX20261130_0003888276
+zdnet.co.kr  https://zdnet.co.kr/view/?no=20261130092237
+## AI 규제
+newsis.com  https://www.newsis.com/view/NISX20261130_0003888359
+hankyung.com  https://www.hankyung.com/article/202611308094O
+## AI 데이터센터
+newsis.com  https://www.newsis.com/view/NISX20261130_0003888359
+## 생성형 AI 정책
+sedaily.com  https://www.sedaily.com/article/20120489?ref=naver
+etnews.com  https://www.etnews.com/20261130000031
+etnews.com  https://www.etnews.com/20261126000319
+## 오픈AI
+etnews.com  https://www.etnews.com/20261130000131
+## AI 반도체 수출
+fnnews.com  https://www.fnnews.com/news/202611301009298499
+yna.co.kr  https://www.yna.co.kr/view/AKR20261130055100009?input=1195m
