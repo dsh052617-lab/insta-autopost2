@@ -1,20 +1,23 @@
-## 인공지능 정부 발표
-sedaily.com  https://www.sedaily.com/article/20120536?ref=naver
-## AI 일자리
+## 블랙웰 18개월 판매 금지 국방수권법
+chosun.com  https://it.chosun.com/
+chosun.com  https://it.chosun.com/news/articleView.html?idxno=3000000002099
+## AI 칩 추적 장치 법안
+heraldcorp.com  https://biz.heraldcorp.com/article/10953454?ref=naver
+sedaily.com  https://www.sedaily.com/article/20118144?ref=naver
+kmib.co.kr  https://www.kmib.co.kr/article/20261124500376
+edaily.co.kr  https://www.edaily.co.kr/News/Read?newsId=02456726645649000&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+dt.co.kr  https://www.dt.co.kr/article/12096837?ref=naver
+## 구글 HBM 직접 조달
+asiae.co.kr  https://view.asiae.co.kr/article/2026112616332046004
+mk.co.kr  https://www.mk.co.kr/article/12214616
+sedaily.com  https://www.sedaily.com/article/20120131?ref=naver
+asiae.co.kr  https://view.asiae.co.kr/article/2026112711273967405
+## AI 투자
+heraldcorp.com  https://biz.heraldcorp.com/article/10953534?ref=naver
+## AI 인수
 newsis.com  https://www.newsis.com/view/NISX20261130_0003888359
-newsis.com  https://www.newsis.com/view/NISX20261130_0003888276
-zdnet.co.kr  https://zdnet.co.kr/view/?no=20261130092237
-## AI 규제
-newsis.com  https://www.newsis.com/view/NISX20261130_0003888359
-hankyung.com  https://www.hankyung.com/article/202611308094O
-## AI 데이터센터
-newsis.com  https://www.newsis.com/view/NISX20261130_0003888359
-## 생성형 AI 정책
-sedaily.com  https://www.sedaily.com/article/20120489?ref=naver
-etnews.com  https://www.etnews.com/20261130000031
-etnews.com  https://www.etnews.com/20261126000319
-## 오픈AI
-etnews.com  https://www.etnews.com/20261130000131
-## AI 반도체 수출
-fnnews.com  https://www.fnnews.com/news/202611301009298499
-yna.co.kr  https://www.yna.co.kr/view/AKR20261130055100009?input=1195m
+asiae.co.kr  https://view.asiae.co.kr/article/2026113010015268600
+heraldcorp.com  https://biz.heraldcorp.com/article/10953390?ref=naver
+asiae.co.kr  https://view.asiae.co.kr/article/2026113009303421941
+news1.kr  https://www.news1.kr/economy/trend/6369934
+hankyung.com  https://magazine.hankyung.com/business/article/202611250464b
