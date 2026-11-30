@@ -1,19 +1,14 @@
-URL: https://www.khan.co.kr/article/202611281034001
-SOURCE: 경향신문 (press)
-PUBLISHED: 2026-11-28
+URL: https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization
+SOURCE: Amazon (official)
+PUBLISHED: 2026-11-23
 
-창장 삼각주 프로젝트 업체 2곳에 설치
-높이 2ｍ·무게 1.5t 초대형 최고성능 장비
-“반입 첫 확인” 보도···경로는 확인 안돼
-미국의 수출통제 대상인 엔비디아의 최첨단 인공지능(AI) 칩 ‘블랙웰’이 중국 내 데이터센터에 설치돼 있다는 보도가 나왔다.
-이 데이터센터는 젠슨 황 엔비디아 최고경영자(CEO)의 혼외 관계 상대로 지목된 앨리스 황과 연계된 것으로 알려져 있어 경영에 복귀한 황 CEO의 부담이 가중될 것이라는 전망이 나온다.
-블룸버그 통신은 27일(현지시간) 중국 규제당국에 제출된 금융거래 관련 서류를 분석한 결과, 상하이의 대규모 데이터센터 프로젝트인 ‘창장(長江) 삼각주 프로젝트’에 참여한 중국 업체 2곳이 엔비디아의 블랙웰 반도체를 탑재한 서버 장비를 설치한 것으로 파악된다고 보도했다.
-블룸버그 보도에 따르면, 두 업체 중 상하이숴야오는 블랙웰 울트라 반도체 72개를 탑재한 엔비디아의 최고성능 서버 시스템 ‘GB300 NVL72’를 확보해 이를 담보로 현지 은행에서 9600만 위안(약 192억원)을 대출받은 것으로 나타났다.
-또 다른 업체인 상하이커잔도 지난해 말 상하이 지방정부 산하 기관이 전액 출자한 금융리스 업체에서 9000만 위안(약 180억원)을 대출받는 과정에서 해당 데이터센터에 블랙웰 반도체를 탑재한 GB200 서버를 보유하고 있다고 밝혔다.
-이 두 업체는 모두 앨리스 황과 직간접적으로 연관돼 있다.
-상하이숴야오는 앨리스 황이 2023년 설립한 싱가포르 업체 메가스피드에 서비스를 제공하고 있다.
-상하이커잔은 일본 도쿄에 있는 넥스파워가 지분 83.3%를 간접 보유하고 있는데, 넥스파워는 앨리스 황이 지배하는 회사라고 중국 경제매체 차이신이 보도한 바 있다.
-블룸버그는 미국의 수출통제에도 불구하고 블랙웰 칩이 앨리스 황과 연계된 중국 데이터센터에 반입된 사실이 확인된 것은 이번이 처음이라고 전했다.
-중국에 반입된 것으로 보이는 GB300 NVL72는 표준형 기준 높이 2ｍ에 무게 1.5t을 넘는 초대형 냉장고 크기의 장비다.
-블룸버그는 중국에 반입된 해당 장비의 일련번호를 추적해 엔비디아 반도체를 탑재한 서버 장비를 제조하는 대만 업체 기가바이트의 제품이라고 분석했다.
-다만 이 장비가 어떤 경로를 거쳐 중국에 반입됐는지는 파악되지 않았다. 기가바이트는 해당 장비의 최초 판매 시점과 판매처에 관한 블룸버그 질의에 답변을 거부했다.
+Key takeaways
+- Decart’s technology will help Amazon further optimize both its inference and custom silicon performance so more customers can train and run AI models faster and at lower cost.
+- Since 2025, Decart's team has worked closely with Amazon to deliver strong performance results on Trainium, using a full-stack approach that spans software and hardware.
+Today, Amazon announced it has signed an agreement to purchase the proprietary technology behind the Decart Optimization Stack (DOS), and bring the Decart AI co-founders—Dean Leitersdorf, Moshe Shalev, and Orian Leitersdorf—along with their team of AI researchers and engineers, to Amazon. With their deep expertise in full-stack performance optimization across hardware and software, Decart brings a strong connection between technology and talent that will help further Amazon’s investment in custom silicon and optimize AI inference for its customers.
+Amazon has long believed that inference speed and compute efficiency are central to the future of AI, and has advanced that vision through innovation across its custom silicon portfolio, from Graviton to Trainium. That work spans large language models, multimodal and agentic systems, and world models, alike. Amazon began working with Decart in 2025, and the collaboration quickly showed how much the two teams shared, from a full-stack view of performance to an appetite for solving some of the world’s most challenging science and engineering problems.
+“Every leap forward in AI starts with getting more out of every chip,” said Peter DeSantis, SVP of foundational AI models, custom silicon, quantum computing, Amazon. “More efficient compute means better training, better reinforcement learning, faster inference, and better models for customers at a lower cost. That's the pillar Trainium and our AI efforts are built on, and from our earliest work with Decart, we knew they were the kind of technologically fearless team who would help us push it even further.”
+“From day one, our mission has been to redefine the boundaries of what AI can do and to make it dramatically more efficient along the way,” said Dean Leitersdorf, co-founder and CEO of Decart. “Joining Amazon gives our team the scale, the customers, and the infrastructure to pursue that mission faster than we could on our own. We’re looking forward to exploring what we can build together.”
+Completion of the transaction is subject to customary closing conditions, including regulatory clearance.
+Cautionary Statement Regarding Forward-Looking Statements
+Amazon’s statements related to the proposed purchase of the Decart Optimization Stack (DOS) and the anticipated hiring of members of the Decart team contain forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding expected benefits of the transaction. These forward-looking statements are inherently uncertain and difficult to predict. We use words and phrases such as will, believe, expect, intend, anticipate, plan, future, potential, continue, look forward, opportunity, and similar expressions, as well as words referring to future outcomes such as accelerate, advance, achieve, deliver, help, build, bring, join, strengthen, expand, improve, pursue, push, explore, and similar expressions to identify forward-looking statements. Actual results and outcomes could differ materially from those projected or forecast in the forward-looking statements for a variety of reasons, including, among others, that the conditions to the completion of the transaction may not be satisfied, or the regulatory approvals required for the transaction may not be obtained on the terms expected, on the anticipated schedule, or at all; closing of the transaction may not occur or may be delayed, either as a result of litigation related to the transaction or otherwise; Amazon may be unable to integrate the acquired technology or achieve the anticipated benefits of the transaction such as anticipated improvements in the speed, performance, cost efficiency, and capabilities of AI workloads, Trainium and other Amazon custom silicon, and Amazon’s chips and model offerings; Amazon may be unable to hire and retain members of the Decart team; operating costs, customer loss, and business disruption (including, without limitation, difficulties in maintaining relationships with employees, partners, and commercial counterparties) may be greater than expected; Amazon may assume unexpected risks and liabilities; completing the transaction may distract Amazon’s management from other important matters; and the other factors discussed in “Risk Factors” in Amazon’s Annual Report on Form 10-K for the fiscal year ended December 31, 2025 and in Amazon’s other filings with the Securities and Exchange Commission. Amazon assumes no obligation to update the information in this press release, except as otherwise required by law. Readers are cautioned not to place undue reliance on these forward-looking statements, which speak only as of the date hereof.
