@@ -423,5 +423,22 @@
     ],
     "media_id": "18117852616849135",
     "permalink": "https://www.instagram.com/p/DgXP4EljNGa/"
+  },
+  {
+    "date": "2026-11-30",
+    "topic": "ai",
+    "kind": "compare",
+    "category": "기술·모델",
+    "title": "AI 3사 대표 모델 점수·가성비 비교",
+    "urls": [
+      "https://artificialanalysis.ai/models/gpt-6-2-astra",
+      "https://artificialanalysis.ai/models/gemini-4-neon",
+      "https://artificialanalysis.ai/models/claude-opus-5-5",
+      "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+      "https://blog.google/intl/ko-kr/company-news/technology/introducing-gemini-4-neon-kr/",
+      "https://claude.com/ko/pricing"
+    ],
+    "media_id": "18194402278407094",
+    "permalink": "https://www.instagram.com/p/DgXWv4Cko6A/"
   }
 ]
