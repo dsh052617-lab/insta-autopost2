@@ -63,7 +63,7 @@ economy, ai 순서로 각 주제를 다음 셋 중 하나로 분류한다.
 category는 금리·통화/물가·생활비/부동산·주거/금융·투자제도/고용·소득/무역·환율/재정·세금/산업·기업/글로벌 경제 중 하나.
 
 ## 2-A) AI(ai) — AI 모델 비교 카드, 최대 일주일에 1번 (게시 21:00)
-- 횟수 제한: `data/history.json`과 draft 이슈에서 kind가 "compare"인 글의 date가 TODAY 포함 최근 7일 안에 있으면 만들지 않고 건너뛴다(프로그램도 거절한다).
+- 횟수 제한: `data/history.json`과 draft 이슈에서 kind가 "compare"인 글의 date가 TODAY 포함 최근 7일 안에 있으면 만들지 않고 건너뛴다(프로그램도 거절한다). 단, `by_request: true`(사용자가 채팅으로 직접 요청한 비교 카드)는 세지 않는다.
 - `docs/rules/compare.md`를 처음부터 끝까지 읽고 그대로 따른다(모델 고르는 기준, "모델명 (서비스명)" 표기, 평가 기관, 출처, 공정성, 구성, JSON 형식, 이슈 제목).
 - 참고: Artificial Analysis 모델 페이지(artificialanalysis.ai/models/<모델>)에서 검증 프로그램이 글자로 읽을 수 있는 건 보통
   Intelligence Index 점수, 문제당 걸린 시간, API 가격뿐이다. 다섯 축을 같은 기관 원문으로 모두 확인할 수 없으면 오각형 대신

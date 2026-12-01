@@ -166,7 +166,9 @@ def main() -> None:
         # 모델 비교 카드는 매번 같은 평가 기관 페이지를 쓰고 제목도 비슷하다 → 예전 비교 카드와의 겹침은 허용하되 주 1회로 제한
         import datetime as _dt
         week_ago = (_dt.date.fromisoformat(post_date) - _dt.timedelta(days=6)).isoformat()
-        recent_cmp = [o for o in others if o.get("kind") == "compare" and (o.get("date") or "") >= week_ago]
+        # 내가 채팅으로 직접 요청한 비교 카드(by_request)는 대체 카드의 주 1회 횟수에 넣지 않는다
+        recent_cmp = [o for o in others if o.get("kind") == "compare" and not o.get("by_request")
+                      and (o.get("date") or "") >= week_ago]
         if recent_cmp and scheduled:
             fail("AI 모델 비교 카드는 일주일에 한 번만 올려요. 최근 비교 카드: "
                  + ", ".join(f"{o.get('date', '')} {o.get('title', '')}" for o in recent_cmp[:2]))
