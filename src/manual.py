@@ -130,7 +130,9 @@ def main() -> None:
         gh.comment(args.issue, "🔎 출처 원문을 가져와 검증하고 카드를 그리는 중이에요 (1~2분, Claude API 요금 없음).")
 
     print("① 출처 원문 가져오기 (신뢰 출처만)")
-    urls = [u for u in spec.get("sources", []) if isinstance(u, str)]
+    # 예약 작업이 URL을 `...` 나 <...> 로 감싸거나 앞뒤 공백을 넣어도 주소만 남긴다
+    urls = [u.strip().strip("`<>\"' ").strip() for u in spec.get("sources", []) if isinstance(u, str)]
+    urls = [u for u in urls if u]
     articles, missing = [], []
     for u in urls:
         a = news.fetch_article(cfg, {"url": u}, max_chars=60000)  # API를 안 쓰는 경로라 본문 전체로 검증 (순위표 아래쪽 숫자까지)
