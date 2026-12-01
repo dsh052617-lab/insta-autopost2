@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-01",
+  "topic": "ai",
+  "version": 1,
+  "post": {
+    "cover_kicker": "AI 속도 조절",
+    "cover_title": "앤트로픽 차세대 AI\n학습 6주 미뤘다",
+    "cover_subtitle": "오픈AI도 초지능 성능 상한선 제안",
+    "slides": [
+      {
+        "heading": "무슨 일이 있었나",
+        "highlight": "최소 6주",
+        "points": [
+          "차세대 모델 **사전학습**을 내년 1월로 연기",
+          "기술 인력 100명 이상을 **안전·보안** 업무로",
+          "특정 사고 때문은 **아니라고** 밝혔어요"
+        ],
+        "terms": [
+          {
+            "term": "사전학습",
+            "meaning": "AI에 방대한 데이터를 넣어 기본 능력을 갖추는 단계"
+          }
+        ]
+      },
+      {
+        "heading": "의회에 제안한 규칙",
+        "highlight": "60~90일",
+        "points": [
+          "새 AI를 다음 AI 개발에 쓰기 전 **유예기간**",
+          "위험 평가와 안전성 시험을 **의무화**",
+          "앤트로픽은 우선 **14일** 유예를 자체 시험"
+        ],
+        "terms": [
+          {
+            "term": "재귀적 자기 개선",
+            "meaning": "AI가 사람 도움 없이 더 뛰어난 AI를 계속 만드는 것"
+          }
+        ]
+      },
+      {
+        "heading": "오픈AI도 같은 날",
+        "highlight": "",
+        "points": [
+          "초지능 성능에 **상한선**을 두자고 제안",
+          "안전장치가 충분할 때만 한계를 **높이자**는 것"
+        ],
+        "terms": [
+          {
+            "term": "초지능",
+            "meaning": "인간의 지능을 뛰어넘는 AI"
+          }
+        ]
+      },
+      {
+        "heading": "확인할 점",
+        "highlight": "",
+        "points": [
+          "내년 1월 미국 의회의 **AI 안전법** 논의",
+          "자체 유예 14일은 제안보다 **짧다**는 비판도"
+        ],
+        "terms": []
+      }
+    ],
+    "takeaways": [
+      "앤트로픽, 차세대 AI 학습 6주 연기",
+      "AI 개발 속도 제한법 도입 제안",
+      "오픈AI도 초지능 상한선 제안"
+    ],
+    "question": "AI 개발 속도를 법으로 제한하는 것, 여러분은 어떻게 생각하나요?",
+    "caption": "앤트로픽이 차세대 AI 모델의 사전학습을 최소 6주 미뤄 내년 1월에 시작하기로 했어요.\n다리오 아모데이 CEO는 보안과 안전성을 높이기 위한 결정이라며, 새 AI를 다음 AI 개발에 쓰기 전 60~90일을 기다리게 하는 법을 미국 의회에 제안했어요.\n같은 날 오픈AI도 초지능의 성능에 상한선을 두자고 밝혔어요.\nAI 개발 경쟁을 이끌던 두 회사가 나란히 속도 조절을 말하기 시작했어요.",
+    "hashtags": [
+      "AGI시대경제",
+      "앤트로픽",
+      "오픈AI",
+      "AI안전",
+      "초지능",
+      "AI규제"
+    ],
+    "needs_disclaimer": true,
+    "claims": [
+      {
+        "claim": "차세대 모델 사전학습 최소 6주 연기",
+        "source": 2,
+        "evidence": "앤트로픽은 차세대 AI 모델의 학습 일정을 최소 6주 미루기로 했으며"
+      },
+      {
+        "claim": "사전학습 시작 내년 1월로 연기",
+        "source": 2,
+        "evidence": "차세대 AI 모델의 사전학습 시작 시점도 내년 1월로 연기했다"
+      },
+      {
+        "claim": "사전학습 정의",
+        "source": 2,
+        "evidence": "사전학습은 AI에 방대한 데이터를 입력해 기본 능력을 갖추도록 하는 개발 단계다"
+      },
+      {
+        "claim": "기술 인력 100명 이상 안전·보안 업무로",
+        "source": 1,
+        "evidence": "moving more than 100 technical employees working on reinforcement learning (RL), pretraining, and inference"
+      },
+      {
+        "claim": "특정 사고 때문 아님",
+        "source": 1,
+        "evidence": "Amodei said the delay wasn’t in response to any specific safety or security incidents"
+      },
+      {
+        "claim": "60~90일 유예기간 법제화 제안",
+        "source": 2,
+        "evidence": "60~90일의 유예기간을 법으로 정하자고 제안했다"
+      },
+      {
+        "claim": "위험 평가 의무화·안전성 시험",
+        "source": 2,
+        "evidence": "AI 개발 과정에서의 위험 평가 의무화, 엄격한 안전성 시험과 감사"
+      },
+      {
+        "claim": "자체 14일 유예 시험",
+        "source": 2,
+        "evidence": "앤트로픽은 우선 자체적으로 14일의 유예기간을 도입해 실효성을 검증하기로 했다"
+      },
+      {
+        "claim": "재귀적 자기 개선 정의",
+        "source": 2,
+        "evidence": "AI가 인간의 도움 없이 자신보다 뛰어난 AI를 개발하고"
+      },
+      {
+        "claim": "오픈AI 초지능 상한선 제안",
+        "source": 2,
+        "evidence": "오픈AI는 인간의 지능을 뛰어넘는 ‘초지능’의 성능에 상한선을 설정하자고 제안했다"
+      },
+      {
+        "claim": "안전장치 충분할 때만 높이자",
+        "source": 2,
+        "evidence": "한계를 설정하고 안전장치가 충분히 마련됐을 때만 이를 높이자는 것이다"
+      },
+      {
+        "claim": "내년 1월 의회 입법 논의",
+        "source": 2,
+        "evidence": "내년 1월 민주당이 미국 연방의회 상·하원 주도권을 확보하는 가운데 AI 안전 관련 입법 논의에도 힘이 실릴지 주목된다"
+      },
+      {
+        "claim": "14일은 제안보다 짧다는 비판",
+        "source": 1,
+        "evidence": "Amodei acknowledges that 14 days is much shorter than the 60+ days he suggests for legislation"
+      }
+    ]
+  },
+  "kind": "news",
+  "custom": false,
+  "request": "앤트로픽 차세대 AI 학습 6주 미뤘다",
+  "sources": [
+    {
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "TechCrunch",
+      "published": "2026-11-30",
+      "tier": "press"
+    },
+    {
+      "title": "잊을만하면 AI 속도조절론 꺼내 내 주식 녹인다…두 선봉장의 말말말",
+      "url": "https://www.mk.co.kr/news/it/12222292",
+      "source": "매일경제",
+      "published": "2026-12-01",
+      "tier": "press"
+    }
+  ],
+  "story": {
+    "reason": "AI 개발을 이끄는 앤트로픽과 오픈AI가 같은 날 나란히 개발 속도 조절을 공식화했고, 앤트로픽은 실제로 차세대 모델 학습을 미뤘다. 여러 매체가 다룬 최근 24시간 최대 AI 이슈이며 지난 게시물(기술·모델, 산업·기업)과 분야가 겹치지 않는다.",
+    "angle": "AI 경쟁의 선두 기업들이 '더 빨리'에서 '안전하게 천천히'로 방향을 틀기 시작했고, 이것이 미국 AI 규제 입법으로 이어질 수 있다는 점.",
+    "category": "안전·윤리"
+  },
+  "verification": {
+    "passed": true,
+    "problems": [],
+    "verified": [
+      {
+        "claim": "차세대 모델 사전학습 최소 6주 연기",
+        "source": 2
+      },
+      {
+        "claim": "사전학습 시작 내년 1월로 연기",
+        "source": 2
+      },
+      {
+        "claim": "사전학습 정의",
+        "source": 2
+      },
+      {
+        "claim": "기술 인력 100명 이상 안전·보안 업무로",
+        "source": 1
+      },
+      {
+        "claim": "특정 사고 때문 아님",
+        "source": 1
+      },
+      {
+        "claim": "60~90일 유예기간 법제화 제안",
+        "source": 2
+      },
+      {
+        "claim": "위험 평가 의무화·안전성 시험",
+        "source": 2
+      },
+      {
+        "claim": "자체 14일 유예 시험",
+        "source": 2
+      },
+      {
+        "claim": "재귀적 자기 개선 정의",
+        "source": 2
+      },
+      {
+        "claim": "오픈AI 초지능 상한선 제안",
+        "source": 2
+      },
+      {
+        "claim": "안전장치 충분할 때만 높이자",
+        "source": 2
+      },
+      {
+        "claim": "내년 1월 의회 입법 논의",
+        "source": 2
+      },
+      {
+        "claim": "14일은 제안보다 짧다는 비판",
+        "source": 1
+      }
+    ]
+  }
+}
