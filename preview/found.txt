@@ -1,24 +1,38 @@
-## AI 기본법
-nocutnews.co.kr  https://www.nocutnews.co.kr/news/6615565?utm_source=naver&utm_medium=article&utm_campaign=20261201182228
-## 과기정통부 AI
-sbs.co.kr  https://biz.sbs.co.kr/article_hub/20000350238?division=NAVER
-yna.co.kr  https://www.yna.co.kr/view/AKR20261202047600017?input=1195m
-sedaily.com  https://www.sedaily.com/article/20121639?ref=naver
-heraldcorp.com  https://biz.heraldcorp.com/article/10956239?ref=naver
-asiae.co.kr  https://view.asiae.co.kr/article/2026120209433814168
-## AI 일자리
-donga.com  https://www.donga.com/news/Society/article/all/20261202/135127240/1
-nocutnews.co.kr  https://www.nocutnews.co.kr/news/6615751?utm_source=naver&utm_medium=article&utm_campaign=20261202100836
-heraldcorp.com  https://biz.heraldcorp.com/article/10956300?ref=naver
-## 오픈AI
-hankyung.com  https://www.hankyung.com/article/202612023927i
-kbs.co.kr  https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727961&ref=A
-newsis.com  https://www.newsis.com/view/NISX20261202_0003891935
-hankyung.com  https://www.hankyung.com/article/202612023752H
-## 엔비디아
-joongang.co.kr  https://www.joongang.co.kr/article/25483831
-yna.co.kr  https://www.yna.co.kr/view/AKR20261202067200091?input=1195m
-hani.co.kr  https://www.hani.co.kr/arti/international/america/1290115.html
-einfomax.co.kr  https://news.einfomax.co.kr/
-einfomax.co.kr  https://news.einfomax.co.kr/news/articleView.html?idxno=4447611
-edaily.co.kr  https://www.edaily.co.kr/News/Read?newsId=02437046645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+## 엔비디아 플릿 인텔리전스
+sedaily.com  https://www.sedaily.com/article/20121478?ref=naver
+hankyung.com  https://www.hankyung.com/article/2026120126141
+hankookilbo.com  https://www.hankookilbo.com/news/article/A2026120110340002257?did=NA
+dt.co.kr  https://www.dt.co.kr/article/12098244?ref=naver
+chosun.com  http://monthly.chosun.com/
+chosun.com  https://monthly.chosun.com/news/articleView.html?idxno=72181
+edaily.co.kr  https://www.edaily.co.kr/News/Read?newsId=03060246645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+joongang.co.kr  https://www.joongang.co.kr/article/25483527
+## 엔비디아 컴플라이언스 책임자
+news1.kr  https://www.news1.kr/world/usa-canada/6372076
+edaily.co.kr  https://www.edaily.co.kr/News/Read?newsId=01735126645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+sedaily.com  https://www.sedaily.com/article/20120183?ref=naver
+## 중국 휴머노이드 수출 허가
+mk.co.kr  https://www.mk.co.kr/article/12223439
+donga.com  https://www.donga.com/news/Inter/article/all/20261202/135126009/2
+bbc.co.uk  http://www.bbc.co.uk/korean
+bbc.com  https://www.bbc.com/korean/articles/cje39x3y4enko?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D
+edaily.co.kr  https://www.edaily.co.kr/News/Read?newsId=04562486645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+yna.co.kr  https://www.yna.co.kr/view/AKR20261201041851009?input=1195m
+mk.co.kr  https://www.mk.co.kr/article/12223017
+## 구글 검색기록 AI 학습 해제
+donga.com  https://it.donga.com/
+donga.com  https://it.donga.com/109915/
+nocutnews.co.kr  https://www.nocutnews.co.kr/news/6588707?utm_source=naver&utm_medium=article&utm_campaign=20261008102833
+hankyung.com  https://www.hankyung.com/article/202609234485i
+## 애플 시리 뉴스 제휴
+dt.co.kr  https://www.dt.co.kr/article/12098323?ref=naver
+chosun.com  https://biz.chosun.com/it-science/ict/2026/12/01/7JG6YHXNYFB35DA2Q4EW2SCNSA/?utm_source=naver&utm_medium=original&utm_campaign=biz
+donga.com  https://www.donga.com/news/It/article/all/20261201/135121354/1
+mk.co.kr  https://www.mk.co.kr/article/12222561
+yna.co.kr  https://www.yna.co.kr/view/AKR20261201028500009?input=1195m
+## AI 해킹 노동연금부
+chosun.com  https://www.chosun.com/economy/tech_it/2026/12/02/6I7NBCE7UNGH7MVY4EUBLL3QEM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+ytn.co.kr  https://www.ytn.co.kr/_ln/0104_202612012037098080
+yna.co.kr  https://www.yna.co.kr/view/AKR20261201186200085?input=1195m
+news1.kr  https://www.news1.kr/world/europe/6371499
+fnnews.com  https://www.fnnews.com/news/202611280349171142
