@@ -1,23 +1,28 @@
-URL: https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/
-SOURCE: Apple (official)
-PUBLISHED: 2026-11-30
+URL: https://www.newsis.com/view/NISX20261201_0003891260
+SOURCE: 뉴시스 (press)
+PUBLISHED: 2026-12-02
 
-QUICK READ
-                    
-                    
-                    
-                        November 30, 2026
-                    
-                    
-                
-Apple partners with news organizations to expand access to news content in Siri AI responses
-Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses. This collaboration expands the ability of Siri AI to provide users with accurate, up-to-date information from the web while continuing Apple’s long-standing support of the journalism industry.
-Through these partnerships, past and real-time reporting from select news publications across the globe will be integrated into broad world knowledge responses within Siri AI. This program begins with participation from publishers such as Associated Press; The Atlantic; Australian Broadcasting Corporation; Axios; BBC; The Chosun Daily; CNN; Condé Nast; The Globe and Mail; The Guardian; Hearst; Los Angeles Times; Newsmax; People Inc.; Postmedia; RNZ; Sports Illustrated; Telegraph; Toronto Star; The Washington Post; USA TODAY Co., which includes USA TODAY, as well as local publications such as The Arizona Republic, The Detroit News, The Indianapolis Star, and The Tennessean; and many more, with additional publishers to come. These partnerships allow Siri AI to reference a broad set of up-to-date news sources, helping to deliver responses that are even more timely and accurate.
-Powered by Apple Intelligence, Siri AI is an entirely new version of Siri that is profoundly more capable and conversational. With personal context understanding, broad world knowledge, onscreen awareness, and even more systemwide app actions, Siri AI helps users find what they need in the moment and answer questions on virtually any topic, all while protecting their privacy. When users ask Siri AI for information, responses include links to the sources referenced to generate the answer. This provides an easy way for users to tap and explore topics in more depth, directly on the publisher’s platform.
-As Siri AI continues to roll out to users around the world, Apple will partner with additional global and regional publishers to deliver locally relevant news content in Siri AI responses.
-Availability
-- Siri AI is currently available in beta and requires an Apple Intelligence-enabled device set to a supported language.
-- Siri AI is available in English, French, Japanese, Korean, Portuguese, and Spanish for devices running iOS 27.2, iPadOS 27.2, macOS 27.2, watchOS 27.2, and visionOS 27.2 or later. Some features may not be available in all regions or languages.
-- Siri AI is currently unavailable in the EU in iOS, iPadOS, and watchOS. Apple is working constructively with the EU in an attempt to find a path forward.
-- Siri AI is not available for users under 13.
-- Certain Apple Intelligence features that rely on server-side models are subject to daily usage limits, including but not limited to Siri AI, intelligent photo editing tools, Image Playground, and AFM 3 Cloud models in Shortcuts. Daily limits may vary by feature, request complexity, system demand, system policies, and other factors. Expanded access to such features will be available for a fee in the future. Use of these features is subject to Apple Intelligence terms and conditions. Learn more at support.apple.com/148587.
+韓 우체국·거래소 털리고 美 CIA·FBI도 표적…전 세계 덮친 'AI발 디지털 스톰' 공포
+등기우편 수취인 73만여명 정보 유출…거래소·금투협도 피해
+美 CIA 비기밀 시스템 침해…FBI는 범죄정보망 침해 의혹 조사
+AI로 여러 기관 동시 겨냥…보안업계 "국가 핵심 시설 공격 대비해야"
+[서울=뉴시스]윤정민 기자 = 국민 일상 속 우편과 소포 배달을 책임지는 우체국도 해킹 피해를 피하지 못했다. 등기우편 수취인 73만여명의 개인정보가 유출되면서 실제 배송 안내처럼 꾸민 스미싱에 악용될 수 있다는 우려가 나온다.
+미국에서는 가장 민감한 정보를 다루는 중앙정보국(CIA)과 연방수사국(FBI)마저 사이버 위협에 직면했다. 미 공군의 인사·군수 업무를 지원하는 클라우드 플랫폼도 해킹 피해를 보면서 여러 군 업무가 한 플랫폼의 보안 사고에 함께 영향을 받을 수 있다는 우려가 커지고 있다.
+인공지능(AI) 도구로 여러 기관을 한꺼번에 겨냥하기 쉬워지면서 보안업계에선 내년 국가 핵심 시설을 노린 더 큰 공격에 대비해야 한다는 경고가 나온다. 'AI발 디지털 스톰'이 본격화할 수 있다는 진단이다.
+[서울=뉴시스] 조성우 기자 = 인터넷우체국이 해킹으로 총 73만여명의 개인정보가 유출된 것으로 나타났다. 사진은 30일 서울 중구 서울중앙우체국 모습.
+과학기술정보통신부 우정사업본부에 따르면 인터넷우체국 개인정보 유출 규모는 총 73만여건으로 집계됐다. 해커들은 모바일 인터넷우체국의 수취인 배달정보 변경서비스에 접근한 것으로 파악됐다. 유출된 정보는 지난 17일부터 24일까지 배달 중이었던 등기우편물 고객의 성명과 주소, 전화번호 등이다. 2026.11.30. [email protected]
+2일 우정사업본부에 따르면 지난달 30일 인터넷우체국 해킹으로 등기우편 수취인 73만여명의 이름과 주소, 전화번호가 유출된 사실이 확인됐다.
+공격자는 모바일 인터넷우체국에서 수취인이 우편물을 받을 장소를 바꾸는 서비스에 무단으로 접근한 것으로 파악됐다. 우정사업본부는 배달장소 변경과 비회원 로그인 기능을 일시 중단했다.
+은행과 증권사에서 침해사고가 잇따른 가운데 여러 상장사와 금융투자회사가 함께 쓰는 업무 시스템에서도 피해가 나왔다.
+한국거래소 상장공시시스템(KIND)에 악성코드가 삽입돼 상장사 공시담당자 등 138명의 이름과 회사 전화번호가 유출됐다. 금융투자협회에서는 회원사가 통계자료 등을 제출하는 업무관리시스템에서 담당자 16명의 정보가 유출됐다. 금융투자업계에서는 협회를 겨냥한 공격에 AI가 쓰인 것으로 보고 있다.
+여러 회사 담당자의 이름과 연락처가 유출된 만큼 거래소나 협회를 사칭한 피싱이 뒤따를 수 있다. 금융당국은 고객용 홈페이지뿐 아니라 외부에서 접근할 수 있는 업무 시스템과 개발·테스트 시스템까지 점검 대상으로 삼았다.
+[워싱턴=AP/뉴시스] 2018년 6월14일(현지시간) 미국 워싱턴 FBI(연방수사국) 본부에서 열린 기자회견을 앞두고 연단에 FBI 문장이 놓여 있다. 2018.06.14.
+AI 도구로 공격 과정의 반복 작업을 자동화하면 한 공격자가 여러 기관을 동시에 노릴 수 있다. 미국 FBI는 적어도 지난 8월부터 여러 공격자가 AI 기반 모의해킹 도구 '아르텍스'를 금융·정부·의료기관 등을 겨냥한 공격에 악용했다고 밝혔다. 일부 사례에서는 공격자가 표적을 겨냥한 뒤 시스템의 관리자급 권한을 얻기까지 3시간이 채 걸리지 않았다. 유럽연합(EU) 집행위원회도 지난달 집행위를 겨냥한 사이버 공격에 공개 AI 도구가 쓰였다고 확인했다.
+미국에서는 정보 분석과 수사에 쓰이는 시스템도 사이버 위협에 노출됐다. AP에 따르면 CIA가 공개 자료를 수집·분석하는 데 쓰는 기밀 시스템이 뚫렸다. 이 사건에 아르텍스가 쓰였을 가능성도 제기됐다. FBI는 별도로 관리 중인 국가 범죄정보 데이터베이스의 침해 의혹을 조사하고 있다.
+영국에서는 사이버 공격 여파로 온라인 복지급여 신청에 차질이 빚어졌다. 노동연금부는 시스템에서 이상 활동을 감지한 뒤 신규 신청과 증빙서류 제출 기능을 차단했다. 앤디 버넘 영국 총리는 지난달 30일 의회에서 이 공격에 AI 도구가 쓰였다고 밝혔다.
+버넘 총리는 11월 한 달간 영국 국가사이버보안센터(NCSC)에 접수된 AI 활용 공격 신고가 직전 6개월치 합계보다 많았다고 밝혔다. NCSC는 2028년까지 영국 주요 기반시설을 겨냥한 랜섬웨어 공격에 AI 기반 악성코드가 쓰일 가능성이 크다고 전망했다.
+국내 보안업계에서도 공격을 자동화하는 것만으로 여러 기관에 피해를 줄 수 있는 만큼 핵심 시설을 노린 공격에 대비해야 한다는 지적이 나온다.
+업계 한 관계자는 "당초 내년에 공격이 정점에 이를 것으로 봤지만 예상보다 일찍 피해가 나타났다"며 "정교한 수법을 동원하기 전부터 여러 시스템에 무차별적으로 침입을 시도하는 과정에서 사고가 나고 있다"고 말했다.
+이어 "지금 해커들은 잽을 던져보는 단계"라며 "국가 핵심 인프라나 시설이 공격받으면 타격이 크다. 그런 공격에 대비해 준비를 단단히 해야 한다"고 밝혔다.
+◎공감언론 뉴시스 [email protected]
+Copyright © NEWSIS.COM, 무단 전재 및 재배포 금지

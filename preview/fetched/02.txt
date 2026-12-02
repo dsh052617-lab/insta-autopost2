@@ -1,15 +1,2 @@
-URL: https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html
-SOURCE: CNBC (press)
-PUBLISHED: 2026-12-01
-
-BEIJING — Starting Dec. 29, China plans to restrict exports of very large and powerful humanoid robots, along with specialized tech knowledge, the Commerce Ministry and Customs Agency said in a joint announcement late Monday.
-The notice cited national security concerns for items that could be used by both civilians and the military in other countries. To export robots listed in the announcement, companies will need to apply with the Commerce Ministry for a license, the document said.
-The restrictions cover robots with legs or wheels for mobility that weigh at least 80 kilograms (about 177 pounds) with a battery, or at least 65 kilograms without a battery.
-Unitree's R1 humanoid weighs less than 30 kg., including the battery, according to the company's website. Its stock fell more than 8% in early Tuesday morning trading, amid broad China market declines. UBTech Robotics shares also dropped by more than 3%.
-If the robots can operate in very hot (131 degrees Fahrenheit or above) or very cold (at or below negative 22 degrees Fahrenheit) environments, or move more quickly than specified speeds, they will also face export controls. Specific kinds of robotic joints are also covered.
-In addition to hardware, the new rules cover a range of related software and technology: data acquisition and model training systems, operating systems for robots with legs and dexterous hand capabilities.
-The robot-specific measures follow Chinese rules that took effect in September to restrict people from leaving the country if they violate tech export controls.
-The U.S. Federal Communications Commission in late July announced restrictions on imports of humanoids and other "advanced robotic devices" from foreign countries due to cybersecurity concerns.
-While Chinese suppliers dominate humanoid robot hardware, traditional robot makers still rely on parts from the U.S. and other countries, Omdia's Lian Jye Su previously said.
-China has meanwhile sought to regulate its burgeoning humanoid robot industry, which authorities even a year ago warned had more than 150 companies.
-The Ministry of Science and Technology late on Monday announced guidelines for developing "smart robots" that include putting humans first and ensuring control of the robots.
+URL: https://www.mk.co.kr/article/12223297
+(본문을 가져오지 못함 — 신뢰 목록 밖이거나 차단·본문 부족)

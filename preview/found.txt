@@ -1,35 +1,24 @@
-## 엔비디아 칩 추적
-hankyung.com  https://www.hankyung.com/article/202612023360i
-sbs.co.kr  https://biz.sbs.co.kr/article_hub/20000350207?division=NAVER
-sbs.co.kr  https://biz.sbs.co.kr/article_hub/20000350199?division=NAVER
-sbs.co.kr  https://biz.sbs.co.kr/article_hub/20000350183?division=NAVER
-hankyung.com  https://www.hankyung.com/article/202612023163i
-mk.co.kr  https://www.mk.co.kr/article/12223297
-## 중국 로봇 수출통제
-hankyung.com  https://www.hankyung.com/article/202612023360i
-yna.co.kr  https://www.yna.co.kr/view/AKR20261202020100011?input=1195m
-sbs.co.kr  https://biz.sbs.co.kr/article_hub/20000350183?division=NAVER
-sedaily.com  https://www.sedaily.com/article/20121472?ref=naver
-## 구글 AI 학습 검색기록
-sbs.co.kr  https://biz.sbs.co.kr/article_hub/20000350166?division=NAVER
-donga.com  https://it.donga.com/
-donga.com  https://it.donga.com/110046/
-chosun.com  https://biz.chosun.com/it-science/ict/2026/12/01/RRI7BFDU7JDRJI5NZXPXCJREW4/?utm_source=naver&utm_medium=original&utm_campaign=biz
-## AI 데이터센터
-chosun.com  http://realty.chosun.com/
-chosun.com  https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120201144.html
-sedaily.com  https://www.sedaily.com/article/20121664?ref=naver
-nocutnews.co.kr  https://www.nocutnews.co.kr/news/6615752?utm_source=naver&utm_medium=article&utm_campaign=20261202100936
-## 인공지능 정부
+## AI 기본법
+nocutnews.co.kr  https://www.nocutnews.co.kr/news/6615565?utm_source=naver&utm_medium=article&utm_campaign=20261201182228
+## 과기정통부 AI
+sbs.co.kr  https://biz.sbs.co.kr/article_hub/20000350238?division=NAVER
+yna.co.kr  https://www.yna.co.kr/view/AKR20261202047600017?input=1195m
+sedaily.com  https://www.sedaily.com/article/20121639?ref=naver
+heraldcorp.com  https://biz.heraldcorp.com/article/10956239?ref=naver
+asiae.co.kr  https://view.asiae.co.kr/article/2026120209433814168
+## AI 일자리
 donga.com  https://www.donga.com/news/Society/article/all/20261202/135127240/1
-chosun.com  http://realty.chosun.com/
-chosun.com  https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120201144.html
-newsis.com  https://www.newsis.com/view/NISX20261202_0003892016
-## AI 반도체 투자
-mt.co.kr  https://www.mt.co.kr/stock/2026/12/02/2026120210040924476
-## 버넘 총리 AI
-newsis.com  https://www.newsis.com/view/NISX20261201_0003891260
-ytn.co.kr  https://www.ytn.co.kr/_ln/0104_202612012329126111
-ytn.co.kr  https://www.ytn.co.kr/_ln/0104_202612012037098080
-yna.co.kr  https://www.yna.co.kr/view/AKR20261201186200085?input=1195m
-joongang.co.kr  https://www.joongang.co.kr/article/25483553
+nocutnews.co.kr  https://www.nocutnews.co.kr/news/6615751?utm_source=naver&utm_medium=article&utm_campaign=20261202100836
+heraldcorp.com  https://biz.heraldcorp.com/article/10956300?ref=naver
+## 오픈AI
+hankyung.com  https://www.hankyung.com/article/202612023927i
+kbs.co.kr  https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727961&ref=A
+newsis.com  https://www.newsis.com/view/NISX20261202_0003891935
+hankyung.com  https://www.hankyung.com/article/202612023752H
+## 엔비디아
+joongang.co.kr  https://www.joongang.co.kr/article/25483831
+yna.co.kr  https://www.yna.co.kr/view/AKR20261202067200091?input=1195m
+hani.co.kr  https://www.hani.co.kr/arti/international/america/1290115.html
+einfomax.co.kr  https://news.einfomax.co.kr/
+einfomax.co.kr  https://news.einfomax.co.kr/news/articleView.html?idxno=4447611
+edaily.co.kr  https://www.edaily.co.kr/News/Read?newsId=02437046645674584&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article

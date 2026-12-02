@@ -1,10 +1,88 @@
-URL: https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/
-SOURCE: TechCrunch (press)
-PUBLISHED: 2026-11-30
+URL: https://www.yna.co.kr/view/AKR20261202020100011
+SOURCE: 연합뉴스 (press)
+PUBLISHED: 2026-12-02
 
-Nvidia is introducing a new set of controls on its chips in the wake of Jensen Huang’s surprise reinstatement as CEO.
-On Monday, Nvidia announced the creation of new C-suite-level positions focused on security and governance, including those of chief compliance officer and chief security officer. The company will also require all non-U.S. neocloud customers to use its Fleet Intelligence software, an open source monitoring program designed to track GPU activity after deployment. The software, launched in May to help customers identify bottlenecks and maximize performance, can also provide real-time integrity and attestation data that could be used to verify the location of GPUs.
-Crucially, Fleet Intelligence does not provide data directly to Nvidia and cannot unilaterally identify smuggled inventory. Instead, the requirement is meant to make the data more easily verifiable and accessible to regulatory agencies such as the U.S. Bureau of Industry and Security, which enforces export controls.
-“We have confidence in Congress, working with the Administration, to establish appropriate limits — including which chips can be exported to countries of concern and in what quantities,” the announcement reads. “We look forward to working with Congress and the Administration to combat smuggling and diversion.”
-The new policies come at a critical time for Nvidia, which has been beset by scandal in recent weeks. Earlier this month, the company was rocked by news of an extramarital affair between Jensen Huang and with former Megaspeed executive Alice Huang, who both purchased GPUs from Nvidia and reportedly maintained contacts with Chinese intelligence services. Since Huang’s reinstatement, Nvidia’s cutting-edge Blackwell GPUs — which are banned from export to China — have been located at a Megaspeed-linked data center in China.
-The new measures come just days before Jensen Huang testifies before Congress, where he will likely face tough questions about potential export-control violations. Huang is scheduled to appear before various China-focused House committees on Tuesday, followed by public testimony before the Senate Banking Committee on Thursday.
+▲ 경향신문 = 김정은 "중, 가장 신뢰하는 이웃" 시진핑 "지지 불변"
+▲ 국민일보 = "북·중의 확실성으로 외부 불확실성 대응"
+▲ 동아일보 = 핵보유 묵인… 北中 정상, 위험한 '베이징 연대'
+▲ 매일일보 = 김정은 베이징 도착… 北·中 '핵 밀월'
+▲ 서울신문 = 시진핑 "北 체제 유지에 협력" 김정은 "中 최우선 전략 관계"
+▲ 세계일보 = 金 "北·中관계 최우선" 習 "北 지지 불변"
+▲ 아시아투데이 = 핵보유국 인정·북미대화… 커지는 中 입김
+▲ 일간투데이 = 하루 53억달러씩 팔았다… 숫자로 본 11월 수출
+▲ 조선일보 = 비핵화 언급 없이… "北中 공동 이익 수호"
+▲ 중앙일보 = 시진핑, 비핵화 대신 "북 체제 지지"
+▲ 한겨레 = 김 "북·중 관계 제1 전략사업" 시 "확고한 지지"
+▲ 한국일보 = 김정은 "북중관계 최우선" 시진핑 "北체제 지지"
+▲ 글로벌이코노믹 = 현대차·기아, 車 넘어 로봇 상용화 첫발
+▲ 대한경제 = 대기업들 내년 투자 국내 줄이고 해외로
+▲ 디지털타임스 = 油 최고가격제… '줄소송' 시한폭탄 임박
+▲ 매일경제 = 내년 최대위협 금리 기업 허리띠 조인다
+▲ 브릿지경제 = "임상진입 18개월 단축" K바이오 중국행 러시
+▲ 서울경제 = PBR 0.85배 밑돌면 증안펀드 가동한다
+▲ 아시아타임즈 = 대기업 확장경영·중소기업 긴축경영
+▲ 아주경제 = 기름값 눌러놓고 1조로 봉합… 갈등 불씨 여전
+▲ 에너지경제 = 동해안 석탄발전, AIDC가 새 돌파구 될까
+▲ 이데일리 = 북미 대화, 中으로 통한다
+▲ 이투데이 = 한화, 태양광 부채 역습 美 대출 추가 유예 착수
+▲ 전자신문 = 中 핵심광물 수출통제 반도체 공급망 균열음
+▲ 파이낸셜뉴스 = 무너지는 국가산단 기업들 … 올 휴·폐업 770곳
+▲ 한국경제 = 98주째 집값 하락 '일산의 눈물'
+▲ 전국매일신문 = 김정은 첫 국빈 방중… 한반도 정세 촉각
+▲ 경기신문 = "고독한 삶, 마지막 길 보듬어야"
+▲ 경기일보 = 코스닥 옥석 가리기 속도… 기술기업 '퇴출 공포'
+▲ 경인일보 = 중·고교 시험 금속탐지기 투입 지침… 재고·기준 없어 '혼란'
+▲ 기호일보 = 달빛어린이병원 지정 권한 받아도 한계는 '여전'
+▲ 신아일보 = 김정은 '국빈' 방중… 시진핑 만나 몸값 높였다
+▲ 인천일보 = 市 빠진 '인천항 종합발전계획' 내항 재개발·스마트 물류 먹구름
+▲ 일간경기 = 소방 인건비 국비 지원 법제화 촉구
+▲ 중부일보 = 개점휴업 보건소… 대체의사도 없다
+▲ 현대일보 = 높아지는 바닷물, 낮은 방재 대책… 인천 매립지 비상
+▲ 강원도민일보 = 강풍 타고 번진 화마…축구장 53개 면적 삼켰다
+▲ 강원일보 = 한밤중 덮친 화마에 축구장 53개 면적 잿더미
+▲ 경남도민신문 = 창녕·합천 역사문화권 정비사업 선정
+▲ 경남도민일보 = 침체일로 마산 대표 상권, 대형가맹점도 잇따라 폐점
+▲ 경남매일 = BNK경남은행·부산은행 합병설 재점화
+▲ 경남신문 = 물폭탄 뚫고… 주민 업고 뛴 70대 이장
+▲ 경남일보 = 함양∼창녕 고속도 55㎞ 오늘 개통
+▲ 경북매일 = 李대통령 "TK신공항 협의체 구성, 실현 가능한 案 만들겠다"
+▲ 경북신문 = 道, 보편적 삶 보장 '경북형 기본사회' 내년 본격 시행
+▲ 경북일보 = "TK, 경부축 중추…SOC 확충 넘어 거점 초연결"
+▲ 경상일보 = AI시대에 주목받는 SMR, 울산의 새 기회로
+▲ 국제신문 = 田 "협력" 호소에도… 시의회, 핵심예산 전방위 삭감
+▲ 대경일보 = "신공항도 통합도 하세월" … 李, TK 민심 직접 들었다
+▲ 대구신문 = 李 대통령 "TK신공항, 현실적 해법 논의하겠다"
+▲ 대구일보 = 안방서 찬물…대구 군공항 '국가 주도 불가' 대못
+▲ 매일신문 = 대구 온 李대통령 "TK신공항 해법 어떻게든 찾겠다"
+▲ 부산일보 = 부처 엇박자에 맑은 물 '시민 혈세' 188억 날릴 판
+▲ 영남일보 = "靑·市·道·국방부 TK공항 팀 구성 실현가능案 마련"
+▲ 울산매일 = 차세대 원전 시장 열린다…울산, 선점 기회 잡아야
+▲ 울산신문 = 울산시, 2030년 '울산환경공단' 설립 공식화
+▲ 울산제일일보 = 울산, 차세대 원전·원전해체 산업 육성
+▲ 광남일보 = 호남반도체 '하수재이용수' 공급시설 구축 빨라진다
+▲ 광주매일신문 = 삼성 '속도'·SK '확장' …호남 반도체 큰 그림 그린다
+▲ 광주일보 = '떡·디저트' 열풍 골목상권 뒤집다
+▲ 남도일보 = 호남 반도체 유치 일등공신 해상풍력, 뒷전으로 밀리나
+▲ 전남매일 = 하수재이용수 하루 30만톤 공급…반도체 용수난 해소
+▲ 전라일보 = 책 멀리하는 전북… 청소년 대출 '꼴찌'
+▲ 전북도민일보 = 새만금 RE100 거점 육성 '가속'
+▲ 전북일보 = "공공기관 유치전 전북 막판결집을"
+▲ 금강일보 = 땜질식 처방 되풀이… 무너지는 학교안전
+▲ 대전일보 = 학생도, 교사도 위험한 학교… 더이상 땜질 처방 안된다
+▲ 동양일보 = 충북 교권침해·학생안전사고 '비일비재'
+▲ 중도일보 = 철도입체화·메가충청스퀘어 시동… '역세권 개발' 속도
+▲ 중부매일 = 코스트코 입점 지연·오창4산단 조성 불확실성 질타
+▲ 충남일보 = 고령층 살림 나아졌다지만… 절반이상 여전히 가난 허덕
+▲ 충북일보 = 충북 핵심사업 다수 내년 정부예산 반영
+▲ 충청도민일보 = 교직원 목숨 앗아간 흉기 난동… 학교 안전망 전면 재점검
+▲ 충청매일 = 보은·옥천~청주공항 광역교통망 새판
+▲ 충청신문 = 반복되는 교내 강력사건… 안전대책은 '제자리'
+▲ 충청일보 = 法 "분양 대금 전액 반환" 대한개발 기망행위 인정
+▲ 충청타임즈 = 청주시 소송 106건 820억
+▲ 삼다일보 = 줄어든 읍면동 예산, 규모도 제각각
+▲ 제민일보 = 2공항 공론조사·주민투표 무게
+▲ 제주매일 = 제주도의회, 편성 기준 모호 읍면동 예산 삭감 '아우성'
+▲ 제주일보 = 여론 조사는 배제될 전망
+ ▲ 한라일보 = 주민투표·공론조사 중 택일
+(서울=연합뉴스)
+제보는 카카오톡 okjebo <저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지> 2026년12월02일 08시00분 송고

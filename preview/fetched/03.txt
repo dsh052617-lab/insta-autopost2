@@ -1,13 +1,10 @@
-URL: https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/
-SOURCE: TechCrunch (press)
-PUBLISHED: 2026-11-30
+URL: https://www.nocutnews.co.kr/news/6615752
+SOURCE: CBS노컷뉴스 (press)
+PUBLISHED: 2026-12-02
 
-Google is backing away from a controversial policy change announced earlier this year that allowed the tech giant to train its AI models on users’ search history unless they turned off search history entirely.
-The policy allowed Google to train AI on users’ history associated with its services, like Google Search, Maps, Shopping, Google Flights, Google Hotels, Google News, and Google Translate.
-On Monday, Google said that it will now decouple users’ search history from allowing the data to be used for AI training. That means users can continue recording and accessing the search history associated with their Google account without being forced to let Google train its AI models on their data.
-Previously, Google provided a way to opt out of AI training, but it wasn’t a stand-alone control, which made it an all-or-nothing choice.
-In a brief announcement on its corporate blog, Google said the new security setting will allow users to opt out of having their “future activity in Search services … used to train generative AI models.” The setting will be rolling out globally over the months ahead, the company added.
-Google didn’t share the reason for backtracking, but the policy certainly had its critics. Nonprofit advocacy groups, like the Electronic Frontier Foundation and the Consumer Federation of America, had raised concerns about the burden this change had placed on consumers to protect their data.
-The update also follows a possible legal fight over Google’s access to user data.
-On August 26, the consumer protection law firm Migliaccio & Rathod LLP announced an investigation that specifically targeted Google’s Search Services History AI training practices. The firm said it was looking into whether “Google users’ images, files, audio recordings, videos, and other media may have been used to train or improve generative AI models without users clearly understanding or affirmatively agreeing to that use.” The law firm said it was looking into potential privacy-related claims, those related to unfair or deceptive trade practices, and others.
-Google did not immediately respond to a request for comment.
+LS머트리얼즈가 미국 인공지능(AI) 데이터센터에 공급할 울트라캐패시터(UC)의 첫 물량을 출하했다. 750억원 규모의 수주가 실제 공급으로 이어지면서 실적 개선에 대한 기대도 커지고 있다.
+UC는 짧은 시간에 많은 전력을 충전하거나 방출하는 에너지 저장장치다. AI 데이터센터용 수소연료전지 발전설비에 적용돼 연산량에 따라 급변하는 전력 수요에 대응하고 출력 변동을 줄이는 역할을 한다.
+회사는 국내 생산시설을 가동하는 동시에 LS에코에너지와 협업해 공급능력을 늘리고 있다. 베트남 생산을 통한 비용 절감이 양사의 수익성 개선에 도움이 될 것으로 기대하고 있다.
+사업 영역도 전력망으로 넓힌다. 재생에너지 확대에 따른 전력 변동을 완화하기 위한 UC 공급을 놓고 글로벌 전력업체와 협의하고 있다.
+홍영호 LS머트리얼즈 대표는 "AIDC와 그리드 시장을 양대 성장축으로 삼아 매출 확대와 수익성 개선을 추진할 계획이다"고 말했다.
+영문기사 보기 (View English Article)
