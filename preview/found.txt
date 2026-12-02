@@ -1,16 +1,35 @@
-## 공공매입임대 추진방안
-heraldcorp.com  https://biz.heraldcorp.com/article/10956304?ref=naver
-nocutnews.co.kr  https://www.nocutnews.co.kr/news/6615746?utm_source=naver&utm_medium=article&utm_campaign=20261202100536
-sbs.co.kr  https://news.sbs.co.kr/news/endPage.do?news_id=N1008873555&plink=ORI&cooper=NAVER
-joongang.co.kr  https://www.joongang.co.kr/article/25483826
-mt.co.kr  https://www.mt.co.kr/estate/2026/12/02/2026120209042916644
-chosun.com  https://biz.chosun.com/policy/policy_sub/2026/12/02/TRL52N7U5VH67FHWZPMFZPTUNI/?utm_source=naver&utm_medium=original&utm_campaign=biz
-## 공공 매입 최장 20년 임대 양도세 감면
-joongang.co.kr  https://www.joongang.co.kr/article/25483826
-sbs.co.kr  https://news.sbs.co.kr/news/endPage.do?news_id=N1008873555&plink=ORI&cooper=NAVER
-khan.co.kr  https://www.khan.co.kr/article/202612020947001
-sedaily.com  https://www.sedaily.com/article/20121611?ref=naver
-## 기존주택 매입 전월세 LH HF 리츠
-heraldcorp.com  https://biz.heraldcorp.com/article/10956304?ref=naver
-sbs.co.kr  https://news.sbs.co.kr/news/endPage.do?news_id=N1008873555&plink=ORI&cooper=NAVER
-sedaily.com  https://www.sedaily.com/article/20121611?ref=naver
+## 엔비디아 칩 추적
+hankyung.com  https://www.hankyung.com/article/202612023360i
+sbs.co.kr  https://biz.sbs.co.kr/article_hub/20000350207?division=NAVER
+sbs.co.kr  https://biz.sbs.co.kr/article_hub/20000350199?division=NAVER
+sbs.co.kr  https://biz.sbs.co.kr/article_hub/20000350183?division=NAVER
+hankyung.com  https://www.hankyung.com/article/202612023163i
+mk.co.kr  https://www.mk.co.kr/article/12223297
+## 중국 로봇 수출통제
+hankyung.com  https://www.hankyung.com/article/202612023360i
+yna.co.kr  https://www.yna.co.kr/view/AKR20261202020100011?input=1195m
+sbs.co.kr  https://biz.sbs.co.kr/article_hub/20000350183?division=NAVER
+sedaily.com  https://www.sedaily.com/article/20121472?ref=naver
+## 구글 AI 학습 검색기록
+sbs.co.kr  https://biz.sbs.co.kr/article_hub/20000350166?division=NAVER
+donga.com  https://it.donga.com/
+donga.com  https://it.donga.com/110046/
+chosun.com  https://biz.chosun.com/it-science/ict/2026/12/01/RRI7BFDU7JDRJI5NZXPXCJREW4/?utm_source=naver&utm_medium=original&utm_campaign=biz
+## AI 데이터센터
+chosun.com  http://realty.chosun.com/
+chosun.com  https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120201144.html
+sedaily.com  https://www.sedaily.com/article/20121664?ref=naver
+nocutnews.co.kr  https://www.nocutnews.co.kr/news/6615752?utm_source=naver&utm_medium=article&utm_campaign=20261202100936
+## 인공지능 정부
+donga.com  https://www.donga.com/news/Society/article/all/20261202/135127240/1
+chosun.com  http://realty.chosun.com/
+chosun.com  https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120201144.html
+newsis.com  https://www.newsis.com/view/NISX20261202_0003892016
+## AI 반도체 투자
+mt.co.kr  https://www.mt.co.kr/stock/2026/12/02/2026120210040924476
+## 버넘 총리 AI
+newsis.com  https://www.newsis.com/view/NISX20261201_0003891260
+ytn.co.kr  https://www.ytn.co.kr/_ln/0104_202612012329126111
+ytn.co.kr  https://www.ytn.co.kr/_ln/0104_202612012037098080
+yna.co.kr  https://www.yna.co.kr/view/AKR20261201186200085?input=1195m
+joongang.co.kr  https://www.joongang.co.kr/article/25483553

@@ -1,23 +1,15 @@
-URL: https://biz.heraldcorp.com/article/10956060
-SOURCE: 헤럴드경제 (press)
-PUBLISHED: 2026-12-02
+URL: https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html
+SOURCE: CNBC (press)
+PUBLISHED: 2026-12-01
 
-주금공, 시세 95%에 최장 20년 임대
-LH, 감정평가액 90% 이하로 주택 매입
-등록임대사업자 양도세 최대 25% 감면
-[헤럴드경제=양영경 기자] 정부가 주택금융공사(HF)를 통해 아파트 등 기존 주택을 매입해 무주택자에게 임대하는 사업을 새롭게 추진한다. 주금공은 출자를 통해 리츠(REITs·부동산투자회사)를 설립하고 가입자 사망 등으로 주택연금이 종료된 담보주택까지 사들여 임대주택으로 활용할 계획이다.
-한국토지주택공사(LH)는 기존 매입임대 체계를 활용해 감정평가액의 90% 이하로 주택을 매입한다. 공공이 임대물량을 최대한 끌어모아 전월세시장을 안정시키겠다는 취지다.
-정부는 2일 관계부처 합동으로 이 같은 내용의 ‘공공매입임대 추진방안’을 발표했다. 이번 대책은 다주택자 규제 강화와 등록임대사업자의 양도소득세 혜택 축소 등으로 임대매물이 매매로 전환되는 데 따른 조치다. 신규 주택 건설에는 시간이 걸리는 만큼 도심 내 기존 주택을 활용해 임대 공급을 신속하게 확대하겠다는 구상이다.
-이를 위해 그동안 주택금융 지원과 보증 업무 등을 담당해 온 주금공이 매입임대사업에 새롭게 참여한다. 주금공은 리츠를 설립하고 전문 자산관리회사(AMC)에 업무를 위탁해 주택 매입과 임대사업을 수행한다. LH는 기존 매입임대 체계를 활용해 주택을 추가로 매입하고 이를 공공임대주택으로 운영한다.
-매입 대상에는 아파트와 일반주택 등 주거 형태에 제한을 두지 않는다. 임차인이 거주하고 있어 시장에서 거래가 쉽지 않은 주택을 적극적으로 매입할 방침이다. 특히 주금공은 가입자 사망 등으로 연금 지급이 종료된 주택연금 담보주택도 매입 대상에 포함하기로 했다.
-매입가격은 유사 주택의 실거래가격과 감정평가액 등을 종합적으로 고려해 시세보다 낮게 책정한다. LH는 감정평가액의 90% 이하로 매입가격을 설정한다. 매입공고와 신청 접수 이후 가격의 적정성, 주택의 안전성 및 하자 여부 등을 심의해 협의매수하는 방식이다. 구체적인 매입 시기와 물량, 대상 주택의 가격·면적 요건 등은 LH와 주금공이 각각 별도로 마련한다.
-입주 문턱도 낮춘다. 기존 공공임대주택보다 소득·자산기준을 높여 다양한 무주택 실수요자가 입주할 수 있도록 할 계획이다.
-주금공 리츠는 공공지원 민간임대주택 요건에 준해 임대료를 주변 시세의 95% 수준으로 설정하고 거주기간은 최대 10년 또는 20년으로 정한다. LH는 도입 예정인 ‘보편형 임대주택’과 연계해 주변 시세보다 저렴한 임대료로 최장 20년간 공급한다.
-임대보증금 비율은 주금공 리츠의 경우 임대사업자가 0
-…100% 범위에서 설정하고 LH의 경우 입주자가 경제적 여건에 따라 20~100% 범위에서 선택할 수 있도록 한다.
-공공이 매입하는 주택에 기존 임차인이 거주하고 있다면 잔여 임대기간을 보장한다. 임대기간 종료 후 재계약 여부는 입주자격 충족 여부 등을 고려해 검토한다.
-공공에 주택을 매각하는 등록임대사업자에게는 세제 혜택을 제공한다. 개인이 매입임대주택으로 등록·임대해 온 조정대상지역 아파트를 내년 말까지 LH나 주금공 리츠에 양도하면 양도세를 25%(2억원 한도) 감면한다. 2028년 양도분에 대해서는 15%(1억원 한도)를 감면한다. 의무임대기간이 남아 있는 경우에는 의무임대 종료일부터 2년 이내 양도하면 감면 혜택을 받을 수 있다.
-주금공 리츠와 LH는 일정 요건을 충족하면 취득세 중과 배제, 재산세 감면, 종합부동산세 합산 배제, 법인세 추가과세 배제 등 기존 매입임대사업 관련 세제 혜택을 받는다.
-정부는 이달 조세특례제한법 개정을 추진하고 내년 1월 공공주택특별법 시행령을 개정해 LH의 보편형 임대주택 유형을 신설할 예정이다. 내년 1분기에는 주택금융공사법을 개정해 주금공의 리츠 설립을 위한 법적 근거를 마련한다. 이후 기관별 매입·임대기준을 확정·공고하고 사업에 착수할 계획이다.
-이번 대책은 최근 이재명 대통령이 지시한 주택가격 급락에 대비한 공공매입 방안과는 별개로 추진된다. 정부 관계자는 “이번 대책은 등록임대사업자 등의 매물이 시장에 나올 것으로 예상되는 상황에서 공공이 이를 매입해 전월세시장을 안정시키기 위한 것”이라며 “주택가격 급락에 대비한 매입 방안은 국토교통부가 별도로 검토하고 있다”고 설명했다.
-y2k@heraldcorp.com
+BEIJING — Starting Dec. 29, China plans to restrict exports of very large and powerful humanoid robots, along with specialized tech knowledge, the Commerce Ministry and Customs Agency said in a joint announcement late Monday.
+The notice cited national security concerns for items that could be used by both civilians and the military in other countries. To export robots listed in the announcement, companies will need to apply with the Commerce Ministry for a license, the document said.
+The restrictions cover robots with legs or wheels for mobility that weigh at least 80 kilograms (about 177 pounds) with a battery, or at least 65 kilograms without a battery.
+Unitree's R1 humanoid weighs less than 30 kg., including the battery, according to the company's website. Its stock fell more than 8% in early Tuesday morning trading, amid broad China market declines. UBTech Robotics shares also dropped by more than 3%.
+If the robots can operate in very hot (131 degrees Fahrenheit or above) or very cold (at or below negative 22 degrees Fahrenheit) environments, or move more quickly than specified speeds, they will also face export controls. Specific kinds of robotic joints are also covered.
+In addition to hardware, the new rules cover a range of related software and technology: data acquisition and model training systems, operating systems for robots with legs and dexterous hand capabilities.
+The robot-specific measures follow Chinese rules that took effect in September to restrict people from leaving the country if they violate tech export controls.
+The U.S. Federal Communications Commission in late July announced restrictions on imports of humanoids and other "advanced robotic devices" from foreign countries due to cybersecurity concerns.
+While Chinese suppliers dominate humanoid robot hardware, traditional robot makers still rely on parts from the U.S. and other countries, Omdia's Lian Jye Su previously said.
+China has meanwhile sought to regulate its burgeoning humanoid robot industry, which authorities even a year ago warned had more than 150 companies.
+The Ministry of Science and Technology late on Monday announced guidelines for developing "smart robots" that include putting humans first and ensuring control of the robots.

@@ -1,0 +1,13 @@
+URL: https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/
+SOURCE: TechCrunch (press)
+PUBLISHED: 2026-11-30
+
+Google is backing away from a controversial policy change announced earlier this year that allowed the tech giant to train its AI models on users’ search history unless they turned off search history entirely.
+The policy allowed Google to train AI on users’ history associated with its services, like Google Search, Maps, Shopping, Google Flights, Google Hotels, Google News, and Google Translate.
+On Monday, Google said that it will now decouple users’ search history from allowing the data to be used for AI training. That means users can continue recording and accessing the search history associated with their Google account without being forced to let Google train its AI models on their data.
+Previously, Google provided a way to opt out of AI training, but it wasn’t a stand-alone control, which made it an all-or-nothing choice.
+In a brief announcement on its corporate blog, Google said the new security setting will allow users to opt out of having their “future activity in Search services … used to train generative AI models.” The setting will be rolling out globally over the months ahead, the company added.
+Google didn’t share the reason for backtracking, but the policy certainly had its critics. Nonprofit advocacy groups, like the Electronic Frontier Foundation and the Consumer Federation of America, had raised concerns about the burden this change had placed on consumers to protect their data.
+The update also follows a possible legal fight over Google’s access to user data.
+On August 26, the consumer protection law firm Migliaccio & Rathod LLP announced an investigation that specifically targeted Google’s Search Services History AI training practices. The firm said it was looking into whether “Google users’ images, files, audio recordings, videos, and other media may have been used to train or improve generative AI models without users clearly understanding or affirmatively agreeing to that use.” The law firm said it was looking into potential privacy-related claims, those related to unfair or deceptive trade practices, and others.
+Google did not immediately respond to a request for comment.
