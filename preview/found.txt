@@ -1,12 +1,20 @@
-## 11월 소비자물가 2.7%
-asiae.co.kr  https://view.asiae.co.kr/article/2026120406110057045
-heraldcorp.com  https://biz.heraldcorp.com/article/10958188?ref=naver
-## 근원물가 2.9% 11월
-## 11월 물가 칩플레이션 PC
-asiae.co.kr  https://view.asiae.co.kr/article/2026120215464982014
-asiae.co.kr  https://view.asiae.co.kr/article/2026120211083660107
-asiae.co.kr  https://view.asiae.co.kr/article/2026120209245510529
-imbc.com  https://imnews.imbc.com/replay/2026/nw1400/article/6868811_36974.html
-newsis.com  https://www.newsis.com/view/NISX20261012_0003822280
-chosun.com  https://www.chosun.com/economy/tech_it/2026/08/28/EIVFB7XNWZBDTPH47OKDCA3JZM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
-fnnews.com  http://www.fnnews.com/news/202604081640155029
+## Anthropic post-quantum encryption
+nytimes.com  http://www.nytimes.com
+nytimes.com  https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html?partner=naver
+nytimes.com  https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html?partner=naver
+## Microsoft buyout AI deadline
+## AI 인공지능 정부 발표
+hankyung.com  https://www.hankyung.com/article/202612049187i
+fnnews.com  https://www.fnnews.com/news/202612040451463758
+newsis.com  https://www.newsis.com/view/NISX20261204_0003895601
+## AI 데이터센터 투자
+heraldcorp.com  https://biz.heraldcorp.com/article/10958997?ref=naver
+edaily.co.kr  https://www.edaily.co.kr/News/Read?newsId=02299286645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
+## AI 반도체 엔비디아 상원
+fnnews.com  https://www.fnnews.com/news/202612040945042805
+kbs.co.kr  https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730106&ref=A
+hankyung.com  https://www.hankyung.com/article/2026120491276
+sbs.co.kr  https://news.sbs.co.kr/news/endPage.do?news_id=N1008877457&plink=ORI&cooper=NAVER
+chosun.com  https://it.chosun.com/
+chosun.com  https://it.chosun.com/news/articleView.html?idxno=3000000002610
+zdnet.co.kr  https://zdnet.co.kr/view/?no=20261204094647

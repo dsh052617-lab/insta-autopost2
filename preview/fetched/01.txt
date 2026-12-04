@@ -1,23 +1,29 @@
-URL: https://view.asiae.co.kr/article/2026120211083660107
-SOURCE: 아시아경제 (press)
-PUBLISHED: 2026-12-02
+URL: https://www.anthropic.com/news
+SOURCE: Anthropic (official)
+PUBLISHED: 2026-12-04
 
-11월 소비자 물가 2.7%로 둔화…장바구니 부담은 여전(종합2보)
-석 달째 2%대지만 농산물 제외 먹거리 강세
-식료품, 에너지 제외 근원물가 2.9%로 상승
-정부 "연말연시 물가 총력 관리"
-지난달 소비자물가가 전년 대비 2.7% 상승하며 석 달 연속 2%대를 기록했다. 김장철을 맞아 농산물 가격은 내렸지만 축·수산물과 가공식품 가격이 크게 뛰어 장바구니 부담은 여전하다. '칩플레이션' 여파로 휴대전화·PC 가격까지 오르며 가계 부담을 키우고 있다. 정부는 연말연시 가격 불안 요인을 점검하고 지방공공요금 인상 시점을 분산해 줄 것을 지방자치단체에 당부했다.
-계임사태 이후 기업들이 커피, 빵, 냉동식품, 라면 등 가공식품 53개 품목에 대해 가격을 인상하면서 '밥상물가'가 비상이다. 그동안 기업이 정부의 물가 안정 대책에 협조하는 차원에서 가격 인상을 자제해오다 국정 공백기에 제품 가격을 무더기로 올렸다는 분석이 많다.사진은 10일 서울의 한 대형마트 라면판매대 모습. 2025.06.10
-석 달째 2%대…김장채소 내렸지만 먹거리 가계 부담 여전
-2일 국가데이터처의 '2026년 11월 소비자물가동향'에 따르면 지난달 소비자물가지수는 120.40(2020=100)으로 전년 동월 대비 2.7% 상승했다. 물가 상승률은 중동전쟁 영향으로 지난 5~6월 3%대까지 올랐다가 7월 2.8%로 내렸다. 8월 3.1%로 반등했으나 9월(2.9%), 10월(2.8%)에 이어 지난달까지 3개월 연속 완만하게 둔화했다.
-품목별로 보면 농축수산물이 전년 동월 대비 2.4% 하락해 전체 물가를 0.19%포인트 끌어내렸다. 특히 채소류는 작황 호조에 따른 출하량 증가로 13.4% 떨어졌다. 김장철을 맞은 가운데 배추가 27.4% 떨어졌고 사과(-16.3%), 토마토(-28.0%), 파프리카(-29.4%), 파(-21.5%), 귤(-5.9%) 등이 큰 폭으로 내렸다. 반면 축산물(4.1%)과 수산물(4.0%)은 전월보다 오름폭이 줄었으나 여전히 높은 상승률을 보였다. 국산쇠고기(9.3%), 수입쇠고기(7.5%), 고등어(5.4%), 갈치(9.8%) 등이 장바구니 부담을 키웠다.
-가공식품 1년 만에 최대폭 상승…'칩플레이션'에 PC 25%↑
-가공식품 물가도 1년 전보다 3.2% 올라 지난해 11월(3.3%) 이후 최대 상승 폭을 기록했다. 이두원 국가데이터처 경제동향통계심의관은 "최근 출고가 인상과 세일가 환원 등이 11월 상승에 영향을 미쳤다"고 설명했다. '칩플레이션' 영향으로 휴대전화(10.8%), 컴퓨터(25.1%) 등 내구재 가격도 5.3% 뛰어 가계 부담을 더했다.
-석유류는 11.1% 상승해 전체 물가를 0.44%포인트 끌어올렸다. 올해 4월부터 8개월 연속 두 자릿수 상승세지만 전월(14.9%)보다는 오름폭이 줄었다. 이 심의관은 "휘발유 가격은 1850원대로 큰 변동이 없으나 지난해 11월 가격 상승에 따른 기저효과로 상승 폭이 축소됐다"고 설명했다.
-외식 물가도 재료비와 운영비 부담으로 3.0% 상승하며 전체 물가를 0.43%포인트 밀어 올렸다.
-자주 구매하는 품목을 중심으로 구성해 체감 물가를 보여주는 생활물가지수는 2.3% 올라 올해 3월(2.3%) 이후 최저 수준을 기록했다. '밥상 물가'인 신선식품지수는 농산물 하락 영향으로 7.4% 떨어졌다. 경제협력개발기구(OECD) 기준 근원물가인 식료품 및 에너지 제외지수는 2.9% 올랐다. 식료품 및 에너지 제외지수가 소비자물가 상승률을 앞지른 것은 지난 8월 이후 3개월 만이다. 농축수산물 하락세가 전월보다 확대됐고, 석유류 상승률도 완만해졌으나 이들은 근원 물가 지표에 포함되지 않아 역전 현상이 빚어졌다고 데이터처는 분석했다.
-소비자물가와 근원물가 상승률 사이의 역전 현상이 지속될지 여부를 두고 이두원 데이터처 경제동향통계심의관은 "12월은 농축수산물이 계절적 영향으로 인해서 하락을 지속할지, (11월 코리아 그랜드페스티벌) 할인 효과가 원래대로 돌아간다면 어떨지 지켜봐야 할 것 같다"고 했다.
-정부 연말 물가 관리 '고삐'…지방공공요금 인상폭 최소화 당부
-정부는 연말연시를 맞아 물가 관리에 총력을 다할 계획이다. 권대영 재정경제부 제1차관은 이날 '물가관계차관회의 및 민생침해 범정부 합동대응반' 회의를 주재하고 "연말연시는 각종 가격과 요금인상이 집중되기 쉬운 시기로 물가관리의 고삐를 더욱 죄어야 할 때"라면서 주요 내구재, 가공식품, 서비스 등 민생밀접 품목의 가격 불안요인을 사전에 점검하고 선제적으로 대응할 것을 주문했다.
-특히 지방공공요금 관리를 위한 지자체 협조를 당부했다. 권 차관은 "물가 관리에는 중앙과 지방이 따로 없다"며 "요금 인상이 불가피하더라도 인상 폭을 최소화하고 시점을 분산해 특정 시기에 가계 부담이 쏠리지 않도록 해달라"라고 말했다.
-<ⓒ투자가를 위한 경제콘텐츠 플랫폼, 아시아경제. 무단전재 배포금지, AI 학습 및 활용 금지>
+News
+Introducing Claude Fable 5.2 and Claude Mythos 5.2
+Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences.
+Investing in the public benefit
+We’re committing a portion of Anthropic’s shares to the Anthropic Public Benefit Fund, a new entity with a structure that increases the stake as the company grows.
+Anthropic files S-1 with the SEC for proposed initial public offering
+Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.
+Early progress on accelerating drug development with Claude
+We're at the start of a major effort to speed up drug development with Claude. Over the past several months, our scientists have engaged in deep research partnerships with six organizations developing new medicines.
+Introducing Claude Haiku 5.5
+Claude Haiku 5.5 is our fastest, most capable small model. Built for high-volume work like summarization, subagents, and browser use.
+Introducing Claude Opus 5.5
+Claude Opus 5.5 leads in agentic coding and knowledge work, and costs 40% less to run than Opus 5 on typical workloads.
+The Situation Report
+A rare Ebola strain is spreading in the DRC, with no confirmed vaccine. Global health organizations are using Claude to respond as fast as possible.
+Read more
+Scenarios for our economic future
+Anthropic’s Economics team is sharing a new model of how AI may affect economic growth, jobs, wages, and more by 2030. The model lets you explore the scenarios, tell us what you think will happen, and see how your answers compare to +10,000 Americans.
+Read more
+The making of Claude Code
+The inside story of how Claude Code went from an internal CLI to Anthropic's coding agent, told by researchers, engineers and early users who built it.
+Read more
+Project Deal: our Claude-run marketplace experiment
+We created a marketplace for employees in our San Francisco office, with one big twist. We tasked Claude with buying, selling and negotiating on our colleagues’ behalf.
+Read more
