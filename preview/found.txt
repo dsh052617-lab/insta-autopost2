@@ -1,25 +1,14 @@
-## 세계경제포럼 미래 일자리 보고서
-mt.co.kr  https://www.mt.co.kr/world/2026/12/03/2026120321555376089
-chosun.com  https://it.chosun.com/
-chosun.com  https://it.chosun.com/news/articleView.html?idxno=3000000002591
-hankyung.com  https://www.hankyung.com/article/2026120379767
-asiae.co.kr  https://view.asiae.co.kr/article/2026120318010548831
-mk.co.kr  https://www.mk.co.kr/article/12225479
-edaily.co.kr  https://www.edaily.co.kr/News/Read?newsId=04103286645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-## WEF Future of Jobs 2027
-hankyung.com  https://magazine.hankyung.com/business/article/202612037203b
-## 양자내성암호 앤트로픽
-newsis.com  https://www.newsis.com/view/NISX20261204_0003895618
-edaily.co.kr  https://www.edaily.co.kr/News/Read?newsId=02256646645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article
-## Microsoft buyouts
-nytimes.com  http://www.nytimes.com
-nytimes.com  https://www.nytimes.com/2026/11/17/opinion/ai-bubble-workers.html?partner=naver
-nytimes.com  https://www.nytimes.com/2026/11/06/briefing/stephen-miller-trump.html?partner=naver
-nytimes.com  https://www.nytimes.com/2026/11/06/business/economy/ai-jobs-layoffs.html?partner=naver
-nytimes.com  https://www.nytimes.com/2026/11/06/technology/microsoft-buyouts.html?partner=naver
-nytimes.com  https://www.nytimes.com/2026/10/30/podcasts/hardfork-anthropic-ipo.html?partner=naver
-nytimes.com  https://www.nytimes.com/2026/10/28/technology/microsoft-earnings-ai.html?partner=naver
-nytimes.com  https://www.nytimes.com/2026/10/27/business/dealbook/winners-losers-anthropic-ipo-ai.html?partner=naver
-nytimes.com  https://www.nytimes.com/2026/10/26/briefing/anthropic-ipo-trump-mississippi-campaigning.html?partner=naver
-nytimes.com  https://www.nytimes.com/2026/10/26/technology/microsoft-buyouts-ai-spending.html?partner=naver
-nytimes.com  https://www.nytimes.com/2026/07/06/technology/microsoft-xbox-layoffs-ai.html?partner=naver
+## 젠슨 황 청문회 밀반입 인정
+hankyung.com  https://www.hankyung.com/article/2026120491276
+zdnet.co.kr  https://zdnet.co.kr/view/?no=20261204094647
+zdnet.co.kr  https://zdnet.co.kr/view/?no=20261204094109
+nocutnews.co.kr  https://www.nocutnews.co.kr/news/6617016?utm_source=naver&utm_medium=article&utm_campaign=20261204094959
+## 문체부 WIPO AI 학습 도서
+fnnews.com  https://www.fnnews.com/news/202612040451463758
+asiae.co.kr  https://view.asiae.co.kr/article/2026120408330373936
+yna.co.kr  https://www.yna.co.kr/view/AKR20261204032800005?input=1195m
+newsis.com  https://www.newsis.com/view/NISX20261204_0003895601
+news1.kr  https://www.news1.kr/life-culture/book/6375728
+joongang.co.kr  https://www.joongang.co.kr/article/25483012
+joongang.co.kr  https://www.joongang.co.kr/article/25482934
+asiae.co.kr  https://view.asiae.co.kr/article/2026110517122795893
