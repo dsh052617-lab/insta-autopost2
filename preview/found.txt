@@ -1,19 +1,17 @@
-## 엔비디아 지연 신고서 SEC
-mt.co.kr  https://www.mt.co.kr/world/2026/12/05/2026120509322850796
-heraldcorp.com  https://biz.heraldcorp.com/article/10959957?ref=naver
+## 국내생산세액공제 반도체 AI로봇부품
+newsis.com  https://www.newsis.com/view/NISX20261204_0003896327
+etnews.com  https://www.etnews.com/20261204000253
+sedaily.com  https://www.sedaily.com/article/20122731?ref=naver
+hankyung.com  https://www.hankyung.com/article/202612049187i
 etoday.co.kr  http://www.etoday.co.kr
-etoday.co.kr  https://www.etoday.co.kr/news/view/2657218
-fnnews.com  https://www.fnnews.com/news/202612050909416839
-mk.co.kr  http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5234700
-## 엔비디아 중대한 결함 분기 보고서
-mt.co.kr  https://www.mt.co.kr/world/2026/12/05/2026120509322850796
-heraldcorp.com  https://biz.heraldcorp.com/article/10959957?ref=naver
-chosun.com  https://www.chosun.com/economy/economy_general/2026/12/05/6VQ577UNURCFLO53PQIETXSTCU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news
+etoday.co.kr  https://www.etoday.co.kr/news/view/2656733
+## 한국형 AMPC 조특법 통과
+fnnews.com  https://www.fnnews.com/news/202612031830316042
+fnnews.com  https://www.fnnews.com/news/202612031608520531
+mt.co.kr  https://www.mt.co.kr/economy/2026/06/19/2026061610214882536
+## 생산세액공제 내년 시행
+newsis.com  https://www.newsis.com/view/NISX20261203_0003893755
 etoday.co.kr  http://www.etoday.co.kr
-etoday.co.kr  https://www.etoday.co.kr/news/view/2657218
-fnnews.com  https://www.fnnews.com/news/202612050909416839
-mk.co.kr  http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5234700
-## 오픈AI 연환산 매출 500억달러
-asiae.co.kr  https://view.asiae.co.kr/article/2026120509441050577
-fnnews.com  https://www.fnnews.com/news/202612050819053588
-kbs.co.kr  https://news.kbs.co.kr/news/pc/view/view.do?ncd=8730907&ref=A
+etoday.co.kr  https://www.etoday.co.kr/news/view/2656948
+hankyung.com  https://www.hankyung.com/article/2026120405891
+hani.co.kr  https://www.hani.co.kr/arti/economy/economy_general/1290596.html
