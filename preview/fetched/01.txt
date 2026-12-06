@@ -1,9 +1,12 @@
-URL: https://www.anthropic.com/news/joint-statement-cryptography
-SOURCE: Anthropic (official)
-PUBLISHED: 2026-12-05
+URL: https://www.fnnews.com/news/202612040749424705
+SOURCE: 파이낸셜뉴스 (press)
+PUBLISHED: 2026-12-04
 
-In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.
-We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.
-We strongly support the government’s call to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.
-AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.
-We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.
+[파이낸셜뉴스] 내년도 청년 월세 지원 예산이 올해 1300억원에서 2694억원으로 늘어난다. 월 소득 274만원 이하인 청년은 매달 최대 20만원의 월세 지원금을 받을 수 있다.
+3일 국토교통부에 따르면 전날 국회 본회의에서 내년도 국토부 소관 예산과 기금이 69조4000억원으로 확정됐다. 올해 본예산 62조8000억원보다 6조6000억원(10.6%) 늘어난 역대 최대 규모다.
+국토부는 주거안정에 재정투자를 집중했다. 공공임대주택 17만2000가구를 비롯해 역대 최대 규모인 21만8000가구의 공적주택을 공급한다.
+청년 주거지원도 확대했다. 부모와 따로 사는 무주택 청년을 대상으로 하는 월세 지원 대상자의 소득 기준이 완화된다. 올해는 월 소득 154만원 이하(올해 중위소득 60%)가 대상인데 소득 공제 30%를 적용한 금액을 기준으로 하기 때문에 공제를 받는 경우 월 소득 220만원 이하인 청년도 신청할 수 있다. 내년부터는 소득 공제를 없애는 대신 월 소득 기준을 274만원 이하(내년 중위소득 100%)으로 상향한다.
+실제 평균 월세가격도 높은 수준을 보이고 있다. 지난 10월 서울 연립·다세대주택 평균 월세가격은 68만4000원으로 집계됐다. 권역별로는 동남권이 96만1000원으로 가장 높았다.
+자산형성 지원도 늘어난다. 부모가 아이 명의로 만든 펀드에 장기간 돈을 적립하면 정부가 매칭 지원하는' 우리아이자립펀드'가 내년 하반기(7~12월)에 출시된다.
+투자 수익에는 이자·배당소득세 비과세 혜택이 적용된다. 19~34세 청년들의 목돈 마련을 지원하는 청년미래적금은 일반형 상품의 소득요건을 폐지해 모든 청년이 가입할 수 있게 바뀐다. 지방 중소기업에 다니는 청년이라면 본인 납입금의 25%를 정부 기여금으로 지원하는 우대 상품에 가입할 수 있다.
+[email protected] 안가을 기자
