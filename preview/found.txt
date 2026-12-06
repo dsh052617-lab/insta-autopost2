@@ -1,18 +1,19 @@
-## Joint statement from Anthropic and OpenAI on recent advances in cryptography
-nytimes.com  http://www.nytimes.com
-nytimes.com  https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html?partner=naver
-## 오픈AI 앤트로픽 암호 약점 내년 상반기 전환
-chosun.com  https://biz.chosun.com/it-science/ict/2026/12/06/3RDYVE6W4ZGMNMSYA3KYE63X4U/?utm_source=naver&utm_medium=original&utm_campaign=biz
-sbs.co.kr  https://news.sbs.co.kr/news/endPage.do?news_id=N1008879507&plink=ORI&cooper=NAVER
-mt.co.kr  https://www.mt.co.kr/world/2026/12/06/2026120608151094641
-hankyung.com  https://www.hankyung.com/article/2026120616647
-kbs.co.kr  https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731136&ref=A
-imbc.com  https://imnews.imbc.com/news/2026/world/article/6871256_36925.html
-yna.co.kr  https://www.yna.co.kr/view/AKR20261206005700091?input=1195m
-seoul.co.kr  https://www.seoul.co.kr/news/economy/industry/2026/12/04/20261204500073?wlog_tag3=naver
-## 오픈AI 앤트로픽 공동성명 양자내성암호
-newsis.com  https://www.newsis.com/view/NISX20261206_0003897335
-zdnet.co.kr  https://zdnet.co.kr/view/?no=20261206092005
-chosun.com  https://biz.chosun.com/it-science/ict/2026/12/06/3RDYVE6W4ZGMNMSYA3KYE63X4U/?utm_source=naver&utm_medium=original&utm_campaign=biz
-sbs.co.kr  https://news.sbs.co.kr/news/endPage.do?news_id=N1008879507&plink=ORI&cooper=NAVER
-mt.co.kr  https://www.mt.co.kr/world/2026/12/06/2026120608151094641
+## 전세 갱신 내년 만기 보증금
+fnnews.com  https://www.fnnews.com/news/202612060928011837
+hankyung.com  https://magazine.hankyung.com/business/article/202612061779b
+sbs.co.kr  https://news.sbs.co.kr/news/endPage.do?news_id=N1008879562&plink=ORI&cooper=NAVER
+yna.co.kr  https://www.yna.co.kr/view/AKR20261205037600003?input=1195m
+newsis.com  https://www.newsis.com/view/NISX20261204_0003895514
+heraldcorp.com  https://biz.heraldcorp.com/article/10959899?ref=naver
+## 국가철도망 계획안 GTX
+donga.com  https://sports.donga.com/region/article/all/20261206/135148462/1
+## 농어촌 기본소득 36개 군
+yna.co.kr  https://www.yna.co.kr/view/AKR20261205021000030?input=1195m
+newsis.com  https://www.newsis.com/view/NISX20261205_0003896882
+## 청년미래적금 소득요건 폐지
+mk.co.kr  https://www.mk.co.kr/article/12225974
+fnnews.com  https://www.fnnews.com/news/202612040749424705
+sbs.co.kr  https://biz.sbs.co.kr/article_hub/20000350753?division=NAVER
+donga.com  https://www.donga.com/news/Economy/article/all/20261204/135140872/2
+fnnews.com  https://www.fnnews.com/news/202612031700110578
+donga.com  https://www.donga.com/news/Economy/article/all/20261203/135138742/1
