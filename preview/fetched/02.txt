@@ -1,6 +1,22 @@
-URL: https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
-SOURCE: Anthropic (official)
-PUBLISHED: 2026-12-02
+URL: https://www.yna.co.kr/view/AKR20261206005700091
+SOURCE: 연합뉴스 (press)
+PUBLISHED: 2026-12-06
 
-A joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle:
-We strongly support the guidance issued by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.
+오픈AI·앤트로픽, 기존 암호체계 약점 발견
+"대중 즉각 위협 아냐…PQC 표준엔 영향 없어"
+내년 상반기까지 시스템 전환 완료 계획
+전체 내용을 이해하기 위해서는 기사 본문과 함께 읽어야 합니다.
+(샌프란시스코=연합뉴스) 권영전 특파원 = 인공지능(AI) 선도 기업인 오픈AI와 앤트로픽이 인터넷 암호 체계의 약점을 발견했다고 재차 밝혔다.
+양사는 5일(현지시간) '암호학의 최근 진전에 대한 공동성명'을 내고 미공개 AI 모델을 시험하는 과정에서 기존 암호체계의 약점을 각기 독자적으로 발견했다고 발표했다.
+이는 앞서 국가안보국(NSA) 등 미국 정부 기관이 지난 2일 양자내성암호(PQC) 전환을 촉구하며 냈던 경고와 같은 내용이다.
+오픈AI와 앤트로픽은 이번에 발견된 취약점에 대해 "대중에게 즉각적인 위협이 되지 않는다"며 "국립표준기술연구소(NIST)의 양자내성암호(PQC) 표준에도 영향이 없다"고 설명했다.
+이들은 해당 취약점은 현존 암호화 기술이 기초로 삼고 있는 수학에 기인한 것으로, 이전부터 존재했던 것이라고 부연했다.
+그러면서 정부가 전환을 촉구한 양자내성암호 표준은 이와 같은 취약점이 없다면서 정부의 발표를 강력히 지지한다고 강조했다.
+양사는 AI 모델을 공개하기 전에 암호화 능력을 사전 시험하는 이유에 대해 "어떤 기능을 수행하는지 미리 파악하고 약점을 조기에 발견해 방어 측이 대응할 시간을 확보하기 위한 것"이라고 설명했다.
+이들은 "AI 기술은 빠르게 발전하고 있으며 미국 연구소만이 유일한 연구기관은 아니다"라며 이와 같은 연구가 필수적임을 강조했다.
+암호학자이자 컴퓨터 분야의 노벨상으로 불리는 튜링상 수상자인 샤피 골드와서 매사추세츠공대(MIT) 교수가 "정당한 연구의 속도를 늦춘다고 해서 잠재적 적대 세력이 독자적으로 유사한 발견을 하는 것을 막을 수는 없다"고 최근 발언한 사실도 언급했다.
+다만 양사는 이와 같은 연구 결과에 대한 접근을 제한하고, 연구 방법이나 발견 시점도 공개하지 않고 있다고 덧붙였다.
+이들은 이와 같은 취약점에 대응해 내년 상반기까지 시스템을 이전(마이그레이션)할 예정이며, 핵심 시스템은 이보다 빨리 전환을 마칠 계획이다.
+이와 관련해 백악관 슈퍼지능(SI·도널드 트럼프 행정부가 AI를 일컫는 용어) 전담반의 제이 클레이턴 위원장은 백악관 공식 '긴급대응47' 엑스(X·옛 트위터) 계정을 통해 "SI 기술이 지속 발전함에 따라 선도 기업이 역사적인 '백악관 협정'에서 약속한 바와 같이 미국인과 전 세계의 이익에 책임감 있게 행동하는 것이 매우 중요하다"며 "행정부는 이들과 전례 없는 협력 체계를 주도해왔고 그간 이뤄진 참여에 감사하고 있다"는 입장을 냈다.
+ comma@yna.co.kr
+제보는 카카오톡 okjebo <저작권자(c) 연합뉴스, 무단 전재-재배포, AI 학습 및 활용 금지> 2026년12월06일 06시56분 송고
