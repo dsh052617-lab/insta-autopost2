@@ -1,19 +1,13 @@
-URL: https://www.etoday.co.kr/news/view/2658553
-SOURCE: 이투데이 (press)
+URL: https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html
+SOURCE: CNBC (press)
 PUBLISHED: 2026-12-09
 
-모덱서스 지분 100% 145억달러에 인수
-獨 플랙트 이어 북미 공조시장 공략 본격화
-노태문 체제 첫 M&A…DX부문 사업구조 재편 속도
-삼성전자가 미국 데이터센터 냉각 솔루션 기업 모덱서스를 약 19조원에 인수한다. AI 인프라 투자 확대에 따라 급성장하는 글로벌 데이터센터 냉각 시장을 선점하기 위한 대규모 인수합병(M&A)이다. 메모리 반도체를 넘어 데이터센터 핵심 인프라까지 사업 영역을 확대하는 동시에 디바이스경험(DX)부문의 미래 성장동력을 확보하겠다는 전략이다.
-삼성전자는 9일 임시 이사회를 열고 미국 뉴욕증권거래소 상장사인 모덱서스 솔루션스(Modexus Solutions)의 지분 100%를 145억달러(약 19조원)에 인수하는 계약을 승인했다고 밝혔다.
-모덱서스는 북미 데이터센터 냉각 시장의 선두권 업체다. 110년 이상 축적한 열관리 기술을 기반으로 AI 데이터센터 냉각과 상업용 냉난방공조(HVAC) 설비를 공급하고 있다. 북미와 유럽, 아시아 등 10개국에서 총 29곳의 생산거점 및 판매·서비스 네트워크를 운영하고 있다.
-삼성전자는 모덱서스가 데이터센터 냉각 시스템의 핵심 설비인 칠러(냉각수 공급 장비)를 비롯해 다양한 공기·액체냉각 제품군과 생산 역량을 갖췄다는 점에 주목했다. 글로벌 하이퍼스케일러(대규모 클라우드 서비스 사업자) 등 북미 주요 AI 데이터센터 사업자를 고객사로 확보하고 있다는 점도 인수 배경이다.
-AI 데이터센터 냉각 시장은 고성능 AI 반도체의 전력 소비량과 발열량이 증가하면서 빠르게 성장하고 있다. 특히 서버의 고집적화에 따라 기존 공기냉각 방식에서 액체냉각 방식으로 기술 전환이 이뤄지면서 관련 설비 수요도 확대되고 있다.
-삼성전자는 독일 공조기업 플랙트에 이어 모덱서스까지 인수하면서 유럽과 북미를 아우르는 글로벌 공조 사업 기반을 갖추게 됐다. 두 기업의 기술력과 고객 네트워크에 삼성전자의 사업 역량을 결합해 북미·유럽·아시아 시장 공략에 속도를 낼 방침이다.
-이번 인수는 삼성전자 DX부문의 사업구조 재편이라는 측면에서도 의미가 크다. 노태문 삼성전자 사장 겸 DX부문장이 모바일경험(MX)사업부장 겸직을 내려놓고 DX부문 경영에 집중한 이후 단행한 첫 M&A다.
-삼성전자는 스마트폰과 TV, 생활가전 등 기존 주력 사업의 경쟁력을 높이는 동시에 공조·로봇·메드텍(의료기술)을 3대 신성장 사업으로 육성하고 있다. 대규모 M&A를 통해 기업간거래(B2B) 사업 기반을 확대하고 소비자용 완제품 중심의 사업구조를 다변화하려는 전략으로 풀이된다.
-로봇 분야에서는 2024년 레인보우로보틱스의 최대주주에 오른 데 이어 올해 대표이사 직속 로봇 사업 전담 조직인 RX사업추진실을 신설했다.
-메드텍 분야에서는 2024년 자회사 삼성메디슨을 통해 프랑스 초음파 AI 기업 소니오를 인수했다. 지난해에는 미국 디지털 헬스케어 플랫폼 기업 젤스를 인수했으며 올해 6월에는 미국 유전자 분석 장비 기업 엘리먼트 바이오사이언스의 1대 주주 지위를 확보했다.
-노 사장은 “AI 인프라 시장은 지속 성장할 것”이라며 “AI 데이터센터 공조 사업에 참여하는 것은 미래 성장을 위한 토대 구축에 반드시 필요하다”고 말했다.
-이어 “플랙트에 이어 글로벌 데이터센터 냉각 분야의 대표 기업인 모덱서스가 합류하면서 삼성전자와의 시너지를 바탕으로 글로벌 공조 시장 공략을 가속화할 수 있게 됐다”며 “두 회사의 기술력에 삼성전자의 사업역량을 더해 공조사업을 핵심 성장동력으로 키워 나가겠다”고 강조했다.
+Samsung Electronics said on Wednesday that it will acquire U.S. cooling systems maker Modexus Solutions for around $14.5 billion, as the South Korean tech giant seeks to expand its presence in the fast-growing AI data center cooling market.
+The deal would be Samsung Electronics' largest-ever acquisition, surpassing its $8 billion purchase of Harman International in 2017, according to local media reports. Samsung had described the Harman deal as the largest-ever overseas takeover by a South Korean company.
+The acquisition announced Wednesday has been unanimously approved by the boards of both companies, and will see Samsung acquire a 100% of Modexus, which will operate as its standalone subsidiary.
+It builds on Samsung's acquisition of Europe's FläktGroup last year and forms a part of its broader push to diversify into new growth areas, including cooling systems, robotics and medical technology.
+Modexus, which has a presence in North America, Europe and Asia, including 29 manufacturing sites across 10 countries, had a market cap of $10.88 billion as of Tuesday, according to LSEG data.
+Shares of Modexus jumped 23.18% in U.S. after-hours trading, while Samsung Electronics shares were down 2.14% in early trading following the announcement.
+The acquisition will give Samsung access to Modexus' portfolio of air- and liquid-cooling technologies, as well as its customer base of major North American hyperscalers and data center operators.
+"The AI infrastructure segment is poised for sustained expansion, and strengthening our presence in AI data center cooling is essential for driving Samsung's future growth," Samsung Electronics President and CEO TM Roh said in a statement.
+The transaction is expected to close in mid-year 2027, subject to shareholder and regulatory approvals.
