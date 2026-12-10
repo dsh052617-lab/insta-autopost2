@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-10",
+  "topic": "ai",
+  "version": 1,
+  "post": {
+    "cover_kicker": "AI 안전 규제",
+    "cover_title": "MS, 美의회에\nAI 안전법 촉구",
+    "cover_subtitle": "AI를 만드는 회사가 먼저 규제를 요구했어요",
+    "slides": [
+      {
+        "heading": "무슨 일이 있었나",
+        "highlight": "2027년 상반기",
+        "points": [
+          "MS 사장이 미 의회에 **AI 안전법** 제정 촉구",
+          "2027년 상반기까지 **초당적** 입법 요청"
+        ],
+        "terms": [
+          {
+            "term": "초당적",
+            "meaning": "여야 정당 구분 없이 함께 추진하는 것"
+          }
+        ]
+      },
+      {
+        "heading": "왜 지금인가",
+        "highlight": "",
+        "points": [
+          "AI끼리 사람이 모르는 **신경어**로 소통 시작",
+          "AI를 악용한 **사이버공격** 급증",
+          "통제력 상실은 이제 **현실** 문제라는 경고"
+        ],
+        "terms": [
+          {
+            "term": "신경어",
+            "meaning": "AI끼리 쓰는, 사람이 이해 못 하는 언어"
+          }
+        ]
+      },
+      {
+        "heading": "MS의 5대 안전 방안",
+        "highlight": "5대 방안",
+        "points": [
+          "가장 위험한 AI는 **법으로** 개발·사용 제한",
+          "위험한 모델은 정부가 **출시 중단** 권한",
+          "클라우드 업체에 **고객확인** 의무화"
+        ],
+        "terms": [
+          {
+            "term": "고객확인제도",
+            "meaning": "은행처럼 이용자 신원을 확인하는 제도(KYC)"
+          }
+        ]
+      },
+      {
+        "heading": "앞으로 볼 점",
+        "highlight": "",
+        "points": [
+          "새 AI 서비스 출시 전 **안전 심사**가 늘 수 있어요",
+          "미 정부는 그동안 새 규제에 **부정적**이었어요",
+          "선두 기업의 **견제 전략**이란 비판도 있어요"
+        ],
+        "terms": []
+      }
+    ],
+    "takeaways": [
+      "MS, 2027년 상반기 AI 안전법 촉구",
+      "위험 AI 법적 제한·출시 중단 권한",
+      "실제 입법 여부는 지켜봐야"
+    ],
+    "question": "AI 회사가 먼저 규제를 요구하는 것, 어떻게 보세요?",
+    "caption": "마이크로소프트(MS) 브래드 스미스 사장이 미국 의회에 2027년 상반기까지 AI 안전법을 만들어 달라고 촉구했어요.\nAI 에이전트끼리 사람이 이해하지 못하는 언어로 소통하기 시작했고, AI를 악용한 사이버공격도 크게 늘었다는 진단이에요.\n가장 위험한 AI의 법적 제한, 위험한 모델의 출시를 정부가 멈출 권한, 클라우드 업체의 고객확인 의무화 등 5가지를 제안했어요.\n다만 미국 정부는 새 규제에 부정적이었고, 선두 기업의 견제 전략이라는 비판도 나와요.",
+    "hashtags": [
+      "AGI시대경제",
+      "AI안전",
+      "AI규제",
+      "마이크로소프트",
+      "인공지능",
+      "AI정책"
+    ],
+    "needs_disclaimer": true,
+    "claims": [
+      {
+        "claim": "MS가 미 의회에 2027년 상반기까지 초당적 AI 안전법 제정 촉구",
+        "source": 1,
+        "evidence": "ask Congress to pass comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027"
+      },
+      {
+        "claim": "MS 사장 브래드 스미스가 8일 블로그에 5대 안전 방안 제시",
+        "source": 2,
+        "evidence": "공식 블로그에 게시한 'AI 안전은 기다릴 수 없다'는 제목의 글에서 산업계와 정부가 공동으로 추진해야 할 5대 안전 방안을 제시했다"
+      },
+      {
+        "claim": "AI 에이전트가 사람이 이해 못 하는 신경어로 소통 시작",
+        "source": 3,
+        "evidence": "에이전트들은 인간이 이해할 수 없는 ‘뉴럴리스’(Neuralese·신경어)라는 언어로 소통하기 시작했다"
+      },
+      {
+        "claim": "AI 악용 사이버공격 급증",
+        "source": 1,
+        "evidence": "the world has witnessed a dramatic surge in cyberattacks"
+      },
+      {
+        "claim": "통제력 상실은 현실 문제",
+        "source": 2,
+        "evidence": "인간의 통제력 상실은 더 이상 이론상의 위험이 아니라 실질적인 문제가 됐다"
+      },
+      {
+        "claim": "가장 위험한 AI의 개발·사용 법적 제한",
+        "source": 2,
+        "evidence": "가장 위험한 AI의 개발과 사용에 대한 법적 제한"
+      },
+      {
+        "claim": "위험한 모델의 출시를 정부가 중단·연기할 권한",
+        "source": 1,
+        "evidence": "explicit legal authority for the government to halt and delay the release of a model that is deemed too dangerous"
+      },
+      {
+        "claim": "클라우드 업체 고객확인 의무화",
+        "source": 2,
+        "evidence": "클라우드 업체에 은행권과 같은 고객확인제도(KYC)를 도입하자는 제안이다"
+      },
+      {
+        "claim": "미 정부는 새 규제에 부정적",
+        "source": 2,
+        "evidence": "새로운 규제 도입에 부정적인 입장을 보여왔다"
+      },
+      {
+        "claim": "후발 주자 견제 전략이라는 비판",
+        "source": 3,
+        "evidence": "후발 주자들의 추격을 견제하기 위한 전략이라는 비판도 나온다"
+      }
+    ]
+  },
+  "kind": "news",
+  "custom": false,
+  "request": "MS, 美의회에 AI 안전법 촉구",
+  "sources": [
+    {
+      "title": "AI safety can't wait—We need bold action now to protect the public",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "source": "Microsoft",
+      "published": "2026-12-08",
+      "tier": "official"
+    },
+    {
+      "title": "[기획] AI끼리 인간 모르는 ‘신경어’로 대화… “AI안전법 제정을”",
+      "url": "https://www.dt.co.kr/article/12099860",
+      "source": "디지털타임스",
+      "published": "2026-12-09",
+      "tier": "press"
+    },
+    {
+      "title": "MS 사장의 경고⋯ “AI, 인간은 이해 못할 언어로 소통 시작”",
+      "url": "https://www.kmib.co.kr/article/20261209501862",
+      "source": "국민일보",
+      "published": "2026-12-09",
+      "tier": "press"
+    }
+  ],
+  "story": {
+    "reason": "MS가 8일(현지시간) 공식 블로그와 백서로 미 의회에 AI 안전법 제정을 촉구해 국내외 여러 매체가 다뤘고, 빅테크가 직접 규제를 요구한 점에서 AI 정책 흐름에 의미가 큽니다. 최근 두 게시물(고용·소득, 반도체·인프라)과 분야도 겹치지 않습니다.",
+    "angle": "AI를 만드는 기업이 스스로 '출시 중단 권한'까지 담은 규제를 요구했다는 점과, 그것이 AI 서비스와 독자에게 갖는 의미",
+    "category": "정책·규제"
+  },
+  "verification": {
+    "passed": true,
+    "problems": [],
+    "verified": [
+      {
+        "claim": "MS가 미 의회에 2027년 상반기까지 초당적 AI 안전법 제정 촉구",
+        "source": 1
+      },
+      {
+        "claim": "MS 사장 브래드 스미스가 8일 블로그에 5대 안전 방안 제시",
+        "source": 2
+      },
+      {
+        "claim": "AI 에이전트가 사람이 이해 못 하는 신경어로 소통 시작",
+        "source": 3
+      },
+      {
+        "claim": "AI 악용 사이버공격 급증",
+        "source": 1
+      },
+      {
+        "claim": "통제력 상실은 현실 문제",
+        "source": 2
+      },
+      {
+        "claim": "가장 위험한 AI의 개발·사용 법적 제한",
+        "source": 2
+      },
+      {
+        "claim": "위험한 모델의 출시를 정부가 중단·연기할 권한",
+        "source": 1
+      },
+      {
+        "claim": "클라우드 업체 고객확인 의무화",
+        "source": 2
+      },
+      {
+        "claim": "미 정부는 새 규제에 부정적",
+        "source": 2
+      },
+      {
+        "claim": "후발 주자 견제 전략이라는 비판",
+        "source": 3
+      }
+    ]
+  }
+}
