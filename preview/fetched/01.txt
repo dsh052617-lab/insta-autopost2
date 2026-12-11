@@ -1,12 +1,2 @@
-URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
-SOURCE: 미국 연방준비제도 (official)
-PUBLISHED: 2026-12-09
-
-December 09, 2026
-Federal Reserve issues FOMC statement
-For release at 2:00 p.m. EST
-The Federal Open Market Committee approved the following statement for release by a 12-0 vote:
-The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system.
-Economic activity is expanding at a strong pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little.
-Inflation remains elevated. Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal. The Committee will deliver price stability.
-For media inquiries, please email [email protected] or call 202-452-2955.
+URL: https://www.bls.gov/news.release/cpi.nr0.htm
+(본문을 가져오지 못함 — 신뢰 목록 밖이거나 차단·본문 부족)
