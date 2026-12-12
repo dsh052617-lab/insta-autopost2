@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-12",
+  "topic": "ai",
+  "version": 1,
+  "post": {
+    "cover_kicker": "AI 안전",
+    "cover_title": "앤트로픽, AI 위험\n평가 높였다",
+    "cover_subtitle": "더 강해진 내부 최고 모델 때문이에요",
+    "slides": [
+      {
+        "heading": "무슨 일이 있었나",
+        "highlight": "위험 상향",
+        "points": [
+          "앤트로픽이 위험 보고서 **업데이트**를 냈어요",
+          "정렬 위험을 매우 낮음에서 **낮음**으로 올렸어요",
+          "AI 연구 자동화 위험은 **불확실**로 바꿨어요"
+        ],
+        "terms": [
+          {
+            "term": "정렬",
+            "meaning": "AI가 사람의 의도에 맞게 행동하도록 하는 것"
+          },
+          {
+            "term": "연구 자동화",
+            "meaning": "AI가 다음 AI 모델 개발을 스스로 돕는 것"
+          }
+        ]
+      },
+      {
+        "heading": "왜 올렸나",
+        "highlight": "최고 모델",
+        "points": [
+          "내부 최고 모델이 **훨씬 강해졌어요**",
+          "특정 사고가 아니라 **평가가 어려워진** 탓이에요",
+          "가중치 **탈취**를 막을 개발사가 없다고 봤어요"
+        ],
+        "terms": [
+          {
+            "term": "가중치",
+            "meaning": "AI 모델이 학습한 결과가 담긴 핵심 자산"
+          }
+        ]
+      },
+      {
+        "heading": "어떻게 대응하나",
+        "highlight": "14일 대기",
+        "points": [
+          "차세대 모델 사전학습을 **미룬** 상태예요",
+          "새 모델을 연구에 쓰기 전 **14일** 대기를 시험해요",
+          "가중치 보호용 **전용 컴퓨팅**을 쓰기 시작했어요"
+        ],
+        "terms": [
+          {
+            "term": "사전학습",
+            "meaning": "대량 데이터로 AI의 기본 능력을 만드는 단계"
+          }
+        ]
+      },
+      {
+        "heading": "나에게는?",
+        "highlight": "",
+        "points": [
+          "선두 AI 기업도 **속도 조절**에 나섰어요",
+          "새 AI 모델 출시 일정이 **늦어질** 수 있어요",
+          "AI 안전 **규제** 논의가 빨라질지 지켜볼 만해요"
+        ],
+        "terms": []
+      }
+    ],
+    "takeaways": [
+      "앤트로픽, AI 위험 평가 상향",
+      "강해진 내부 모델이 주된 이유",
+      "개발 속도 조절·보안 강화"
+    ],
+    "question": "AI 개발이 늦어지더라도 안전이 먼저라고 생각하나요?",
+    "caption": "앤트로픽이 AI의 재앙적 위험 평가를 높인 위험 보고서 업데이트를 냈어요.\n내부 최고 모델이 크게 강해지면서 정렬 위험은 매우 낮음에서 낮음으로, AI 연구개발 자동화 위험은 낮음에서 불확실로 바뀌었어요.\n특정 사고 때문이 아니라 모델이 강해져 평가가 어려워졌다는 설명이에요.\n차세대 모델 사전학습은 미룬 상태이고, 새 모델을 연구에 쓰기 전 14일을 기다리는 방식도 시험하고 있어요.",
+    "hashtags": [
+      "AGI시대경제",
+      "앤트로픽",
+      "AI안전",
+      "인공지능",
+      "AI규제"
+    ],
+    "needs_disclaimer": true,
+    "claims": [
+      {
+        "claim": "위험 보고서 업데이트 공개",
+        "source": 1,
+        "evidence": "Today, we’re publishing two updates to that report"
+      },
+      {
+        "claim": "정렬 위험 매우 낮음→낮음",
+        "source": 2,
+        "evidence": "‘정렬’ 부문의 위험 수준도 ‘매우 낮음’에서 ‘낮음’으로 높였다"
+      },
+      {
+        "claim": "연구 자동화 위험 낮음→불확실",
+        "source": 2,
+        "evidence": "재앙적 위험 수준을 기존 ‘낮음’에서 ‘불확실’로 변경했다"
+      },
+      {
+        "claim": "최고 모델이 훨씬 강해짐",
+        "source": 1,
+        "evidence": "is substantially more capable than the models covered by our August Risk Report"
+      },
+      {
+        "claim": "특정 사고 때문이 아님",
+        "source": 1,
+        "evidence": "This update is not based on any internal incident or specific observation about alignment-related behavior."
+      },
+      {
+        "claim": "가중치 탈취를 막을 개발사 없음",
+        "source": 2,
+        "evidence": "가중치 등을 탈취하려 할 경우 이를 막아낼 수 있는 개발사가 사실상 없다고 봤다"
+      },
+      {
+        "claim": "차세대 모델 사전학습 연기",
+        "source": 1,
+        "evidence": "we’ve delayed pretraining for our next frontier model until January"
+      },
+      {
+        "claim": "14일 대기 시험",
+        "source": 1,
+        "evidence": "We’re also experimenting with a 14-day waiting period before we use new frontier models for capabilities research."
+      },
+      {
+        "claim": "가중치 보호용 제한 컴퓨팅 클러스터",
+        "source": 1,
+        "evidence": "we’ve started requiring them for training and running our most capable models"
+      },
+      {
+        "claim": "개발 속도 조절",
+        "source": 2,
+        "evidence": "최첨단 모델의 개발 속도를 조절하고 연구시설의 보안을 강화하고 있다"
+      }
+    ]
+  },
+  "kind": "news",
+  "custom": false,
+  "request": "앤트로픽, AI 위험 평가 높였다",
+  "sources": [
+    {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Anthropic",
+      "published": "2026-12-10",
+      "tier": "official"
+    },
+    {
+      "title": "“2년 뒤 인간 뛰어넘는 AI”…앤트로픽, 개발 위험 수위 높였다",
+      "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/11/20261211500165",
+      "source": "서울신문",
+      "published": "2026-12-11",
+      "tier": "press"
+    }
+  ],
+  "story": {
+    "reason": "앤트로픽이 10일 위험 보고서를 갱신해 정렬·AI 연구 자동화 위험 평가를 올렸고, 국내외 여러 매체가 다뤘어요. 12/1 '학습 6주 연기' 글 이후 새로 나온 공식 평가 변경이라 후속 보도로 골랐어요.",
+    "angle": "선두 AI 기업이 스스로 위험 평가를 높이고 개발 속도를 조절한다는 것이 AI 산업과 규제에 주는 의미",
+    "category": "안전·윤리"
+  },
+  "verification": {
+    "passed": true,
+    "problems": [],
+    "verified": [
+      {
+        "claim": "위험 보고서 업데이트 공개",
+        "source": 1
+      },
+      {
+        "claim": "정렬 위험 매우 낮음→낮음",
+        "source": 2
+      },
+      {
+        "claim": "연구 자동화 위험 낮음→불확실",
+        "source": 2
+      },
+      {
+        "claim": "최고 모델이 훨씬 강해짐",
+        "source": 1
+      },
+      {
+        "claim": "특정 사고 때문이 아님",
+        "source": 1
+      },
+      {
+        "claim": "가중치 탈취를 막을 개발사 없음",
+        "source": 2
+      },
+      {
+        "claim": "차세대 모델 사전학습 연기",
+        "source": 1
+      },
+      {
+        "claim": "14일 대기 시험",
+        "source": 1
+      },
+      {
+        "claim": "가중치 보호용 제한 컴퓨팅 클러스터",
+        "source": 1
+      },
+      {
+        "claim": "개발 속도 조절",
+        "source": 2
+      }
+    ]
+  }
+}
