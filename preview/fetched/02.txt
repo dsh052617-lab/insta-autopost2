@@ -1,33 +1,19 @@
-URL: https://www.fnnews.com/news/202612131206335300
-SOURCE: 파이낸셜뉴스 (press)
-PUBLISHED: 2026-12-13
+URL: https://mbiz.heraldcorp.com/article/10962581
+SOURCE: 헤럴드경제 (press)
+PUBLISHED: 2026-12-08
 
-5대銀 엔화예금 1조3276억엔
-2024년 '엔테크 열풍' 당시 넘어서
-개인·기업 엔화예금 동반 증가
-이달 엔화 매수액, 매도액의 10배
-|  | 
-| 5대 시중은행 월말 엔화예금 잔액 추이 | 
-| (엔) | 
-|  | 
-| (KB국민·신한·하나·우리·NH농협은행) | 
-|  | 엔화예금 잔액 | 
-| 2026년 5월 | 8764억 | 
-| 6월 | 9058억 | 
-| 7월 | 1조344억 | 
-| 8월 | 1조768억 | 
-| 9월 | 1조1443억 | 
-| 10월 | 1조1582억 | 
-| 11월 | 1조2885억 | 
-| 12월 10일 | 1조3276억 | 
-[파이낸셜뉴스] 슈퍼 엔저가 장기화되면서 엔테크(엔화+재테크) 열풍이 금융권 전반에 몰아치고 있다. 특히, 원·엔 환율이 19년 만에 800원대 초반의 최저 수준까지 떨어지면서 5대 시중은행의 엔화예금 잔액은 반년 만에 약 4500억엔(3조7000억원) 불어났다. 엔화 반등을 기대하는 투자 수요가 몰리면서 지난 2024년 슈퍼 엔저를 뛰어넘는 엔화 예금 호황기에 진입했다는 분석이다.
-13일 금융권에 따르면 5대 시중은행(KB국민·신한·하나·우리·NH농협은행)의 지난 10일 기준 엔화예금 잔액은 1조3276억엔으로 집계됐다.
-올해 5월 말 8764억엔까지 줄었던 5대 은행의 엔화예금 잔액은 지난 6월부터 6개월 연속 폭발적으로 늘었다. 지난달 말 1조2885억엔을 기록한 데 이어 이달 들어서도 열흘 만에 391억엔이 불어났다. 지난 6월부터 이달 10일까지 늘어난 엔화예금은 약 4512억엔으로, 원화로 환산하면 3조7000억원에 달한다.
-5대 은행의 엔화예금 잔액은 2024년 슈퍼 엔저 당시 기록했던 월말 최고치인 1조2705억엔도 넘어섰다. 당시 원·엔 환율은 100엔당 850원대까지 떨어지면서 엔화 투자 열풍이 불었다. 이후 엔화 가치가 반등해 환차익을 실현하려는 투자자들이 늘어 엔화예금 잔액은 감소했다.
-최근 반도체 수출 호황에 따른 원화 강세와 엔화 약세가 맞물리면서 원·엔 환율이 하락세를 보이고 있다. 올해 상반기까지 100엔당 900원대를 유지하던 원·엔 환율은 지난 7일 810원대까지 떨어지며 약 19년 만에 최저 수준을 기록했다.
-기업의 엔화예금 잔액도 증가세다. 개인들이 환차익을 기대하며 엔화를 사들이는 가운데 기업들도 무역대금 결제와 외화 유동성 확보 등을 위해 엔화 보유를 확대하고 있다.
-은행권 관계자는 "엔화예금을 고액으로 보유하는 고객은 대부분 수출기업"이라며 "기업들은 외화 자금을 송금하기 전까지 예치해 두거나 외화 유동성을 확보하기 위해 고액의 외화예금을 보유하는 경우가 많다"고 설명했다.
-엔저 장기화에 엔화 환전 규모도 확대되고 있다. 올해 들어 지난 10일까지 5대 시중은행에서 원화를 엔화로 환전한 금액은 3196억엔으로 지난해 연간 환전액(2637억엔)보다 21.2% 늘었다. 엔테크 열풍이 불었던 지난 2024년 연간 환전액(3183억엔)도 이미 넘어섰다. 일본 여행 등을 위한 실수요에 더해 엔화 가치가 낮을 때 미리 확보해 두려는 투자 수요가 더해진 것으로 풀이된다.  
-다만 시장에서는 원·엔 환율이 당분간 낮은 수준을 유지할 것이라는 전망이 나온다. 일본은행(BOJ)이 기준금리를 인상하더라도 원화 강세가 지속될 경우 원·엔 환율의 반등 폭은 제한적일 수 있다는 분석이다.
-서정훈 하나은행 연구위원은 "BOJ의 12월 금리 인상 가능성에도 미국 연준의 매파적 기조로 엔화 약세 압력이 우위를 보일 것이라 엔화의 추세적 강세 전환은 쉽지 않을 것으로 예상한다"며 "이달 원·엔 환율 예상 범위는 100엔당 815~840원선 수준일 것"이라고 전망했다.
-[email protected] 이현정 기자
+KDI's December economic outlook downgrades consumption assessment after three months of 'moderate recovery'
+Real wages up just 0.6% through September; retail sales fall 2.7% in October
+Employment slumps in hospitality and food services; employment rate for those aged 20–24 drops 1.6 percentage points in a month
+AI infrastructure investment has continued to drive exports and manufacturing output, but the recovery in household consumption has lost momentum. Real wage growth came to just 0.6% in the January–September period, and rising household loan rates have further squeezed consumers' purchasing power. Output growth in wholesale and retail trade as well as accommodation and food services has slowed, and employment conditions have worsened for workers in their 20s — a group with a high share of temporary positions in the service sector.
+According to the Korea Development Institute's December Economic Trends report released Tuesday, South Korea's economy has continued to expand, led by sectors tied to AI infrastructure investment. KDI described the economy as being in an "expansionary phase" this month, upgrading its language from last month's assessment of "sustained solid growth." On consumption, the institute had used the phrase "moderate recovery" for three consecutive months starting in September, but this month downgraded that assessment to "weakening recovery."
+Real wages barely rise; retail sales decline deepens
+Private consumption posted only a modest increase in the third quarter, while the retail sales index fell 2.7% in October from a year earlier — a drop 2.2 percentage points steeper than September's 0.5% decline. KDI said that with real wage improvement sluggish, rising household loan rates and greater stock market volatility have constrained households' ability to spend.
+Inflationary pressure also persisted. Consumer price inflation eased slightly to 2.7% in November from 2.8% the previous month. The rate of increase in petroleum products fell from 14.9% to 11.1%, but core inflation edged up from 2.8% to 2.9% over the same period.
+KDI said the slowdown in consumer spending is rippling through to output and employment in related industries. Growth in service sector output has decelerated, particularly in wholesale and retail trade and in accommodation and food services. In October, the number of regular workers rose by 287,000 from a year earlier, but temporary workers fell by 107,000. By industry, employment in accommodation and food services dropped by 81,000, while arts, sports and leisure services shed 34,000 jobs.
+The employment rate for workers in their 20s — who account for a disproportionately large share of temporary positions in the service sector — fell 1.2 percentage points from the previous month on a seasonally adjusted basis. The decline was particularly sharp among those aged 20 to 24, whose employment rate dropped 1.6 percentage points.
+AI-linked exports and facility investment hold strong; construction improves on non-residential activity
+Exports and facility investment tied to AI infrastructure continued to perform well. November exports rose 100.2% from a year earlier, driven by information and communications technology products. Facility investment in October climbed 23.6%, boosted by strong machinery investment and an increase in working days.
+Total industrial output in October grew 8.3% year-on-year, accelerating from 1.2% in September. Mining and manufacturing output expanded 16.1%, construction output rose 15.3%, and service sector output increased 4.5%.
+The slump in construction investment eased, led by non-residential building — including semiconductor factories — and civil engineering works. Non-residential construction and civil engineering grew 16.1% and 29.8%, respectively, in September and October in nominal terms, while residential construction contracted 1.1%. KDI said AI infrastructure-related sectors are driving the economic expansion, but divergence across sectors — particularly between consumption and employment on one side and export-driven industries on the other — remains a concern.
+fact0514@heraldcorp.com

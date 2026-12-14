@@ -1,24 +1,48 @@
-URL: https://www.ytn.co.kr/_ln/0104_202612081428028632
-SOURCE: YTN (press)
+URL: https://www.kdi.re.kr/research/monTrends?pub_no=19348
+SOURCE: KDI 한국개발연구원 (official)
 PUBLISHED: 2026-12-08
 
-AD
-				원화 가치가 상승세를 이어가고 있는 데 반해 엔화는 약세를 거듭하면서 원·엔 환율이 약 19년 만에 가장 낮은 수준으로 떨어졌습니다.
-엔화에 비해 상당히 비싸져 버린 원화에 일본인들에게 한국 여행마저 '그림의 떡'이 될 수 있다고 아사히신문이 보도했습니다.
-오늘(8일) 기준 1엔당 원화 환율은 8.19원으로 2007년 12월 17일(8.186원) 이후 19년 만에 가장 낮은 수준을 나타내고 있습니다.
-6월 한국 유학을 시작한 구도 나오코 씨는 이 신문에 유학 초기 1엔당 9.5원 정도였는데 자신이 가진 엔화의 구매력이 당시에 비해 10% 이상 하락한 셈이 됐다고 전했습니다.
-아사히는 코로나19 사태 이후 독보적인 달러 강세 속에서 함께 약세 처지였던 엔화와 원화가 최근 입지가 달라진 이유로 양국 중앙은행의 금리 정책 차이를 들었습니다.
-한국은행은 물가 상승 억제를 최우선 과제로 내세우고 연내 3차례 금리 인상을 단행했지만, 일본은행은 같은 기간 2차례 인상에 그쳤습니다.
-또 연속적인 금리 인상에는 부정적인 입장으로 알려졌습니다.
-다이이치라이프 자산운용 경제연구소 분석가는 "일본 정부가 금리 인상에 소극적인 태도를 보이는 듯해 시장은 일본은행이 향후에도 꾸준히 금리 인상을 이어갈 수 있을지 한국만큼 확실하지 않다고 보고 있다"고 말했습니다.
-그러면서 엔화와 원화 간 금리 차이가 확대될 것이라는 전망에 힘이 실리면서 원화를 매수하고 엔화를 매도하는 움직임으로 이어지고 있다고 분석했습니다.
-한국이 인공지능 투자용 반도체 수출에서 호황을 누리면서 수출로 벌어들인 외화를 원화로 환전하는 수요가 커 원화 강세를 지탱하는 것도 10월까지 무역수지가 6개월 연속 적자를 기록한 일본 통화와 사정이 달라진 원인으로 꼽혔습니다.
-아사히는 엔저·원화 강세 현상이 지속될 경우 일본인에게 가장 가까운 해외여행지인 한국조차 비용 부담이 커진다고 지적했습니다.
-그러면서 환율 부담에 일본인들이 선뜻 나서지 못하게 된 해외여행이 점점 더 '그림의 떡'이 될 수 있다고 썼습니다.
-YTN 이승배 (sbi@ytn.co.kr)
-※ '당신의 제보가 뉴스가 됩니다'
-[카카오톡] YTN 검색해 채널 추가
-[전화] 02-398-8585
-[메일] social@ytn.co.kr
-[저작권자(c) YTN 무단전재, 재배포 및 AI 데이터 활용 금지]
-AD
+- 국문요약
+  ■ 우리 경제는 AI 인프라 투자 관련 부문을 중심으로 경기 확장 국면을 이어가고 있으나, 부문별 격차는 지속되는 모습 ○ 수출과 설비투자는 AI 인프라 투자와 밀접한 부문을 중심으로 호조를 이어가며 관련 제조업의 견조한 생산 흐름을 뒷받침 - 반도체 수출이 호조를 이어가는 가운데, AI 데이터센터 건설과 밀접한 전자기기, 비철금속, 철강제품의 수출과 기계류 설비투자도 견조한 증가세를 유지 - 한편, 건설업은 지방 주택시장의 부진이 이어지는 가운데서도 반도체 공장 등 비주거용 건축과 토목 플랜트 부문이 개선되면서 부진이 점차 완화 ○ 반면, 실질임금 개선이 더디고 금융 여건도 부담으로 작용하면서 소비 개선세가 약화되었으며, 이러한 흐름이 관련 업종의 생산과 고용으로도 파급되는 모습 - 3/4분기 민간소비가 소폭 증가에 그친 데 이어 10월에는 소매판매액의 감소폭이 확대되었으며, 서비스업생산도 도소매업과 숙박 및 음식점업 등 소비와 밀접한 업종을 중심으로 증가세가 둔화 - 전반적인 고용 회복이 완만한 가운데 내수와 밀접한 서비스업의 생산이 감소세를 보이면서 서비스업 임시직 비중이 높은 청년층(20대)의 고용 여건이 악화되는 등 부문별 경기 격차가 노동시장에도 반영됨.
+- 영문요약
+  ■ The Korean economy continues to expand, led by industries tied to investment in AI infrastructure, but disparities in performance across sectors appear to persist. ○ Exports and equipment investment remain strong, particularly in sectors closely associated with AI infrastructure investment, supporting solid output in the related manufacturing industries. - Semiconductor exports continue to post robust gains. Exports of electronic equipment, nonferrous metals, and steel products, all closely linked to AI data center construction, are also growing at a solid pace, as is investment in machinery. - Weakness in construction is gradually easing despite the continued slump in regional housing markets, as activity picks up in non-residential building, including semiconductor plants, and in plant construction within civil engineering. ○ By contrast, the recovery in consumption has weakened amid slow real wage growth and financial constraints, with the effects also appearing to extend to output and employment in related industries. - Retail sales fell more sharply in October, while private consumption rose only slightly in the third quarter. Growth in services production also slowed, particularly in consumption-facing industries, including wholesale and retail trade and accommodation and food services. - Sectoral disparities are also evident in the labor market, as employment recovers only modestly and declining output in services tied to domestic demand worsens conditions for people in their 20s,among whom temporary service jobs account for a large share of employment.
+- 국문 목차
+  
+										주요 경제지표
+요약 및 평가
+경제동향 주요지표
+1. 국내총생산(2020년 불변가격)
+2. 경기
+3. 소비
+4. 설비투자
+5. 건설투자
+6-1. 수출, 수입 및 교역조건
+6-2. 경상수지 및 금융계정
+7. 고용 및 임금
+8. 물가
+9-1. 금융시장 (I)
+9-2. 금융시장 (II)
+10. 부동산시장
+11-1. 세계경제 동향 (I)
+11-2. 세계경제 동향 (II)
+- 영문 목차
+  
+										Major Economic Indicators
+Summary and Assessment
+Major Indicators of the Korean Economy
+1. Gross Domestic Product(at 2020 Constant Prices)
+2. Economic Activity
+3. Consumption
+4. Equipment Investment
+5. Construction Investment
+6-1. Exports, Imports and Terms of Trade
+6-2. Current Account and Financial Account
+7. Employment and Wage
+8. Price Indices
+9-1. Financial Market (I)
+9-2. Financial Market (II)
+10. Housing Market
+11-1. Major Indicators of the World Economy (I)
+11-2. Major Indicators of the World Economy (II)
+한국개발연구원의 본 저작물은 “공공누리 제1유형 : 출처표시” 조건에 따라 이용할 수 있습니다. 저작권정책 참조
+무단등록 및 수집 방지를 위해 아래 보안문자를 입력해 주세요.
