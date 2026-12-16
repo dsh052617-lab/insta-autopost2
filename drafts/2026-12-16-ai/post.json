@@ -1,0 +1,266 @@
+{
+  "date": "2026-12-16",
+  "topic": "ai",
+  "version": 1,
+  "post": {
+    "cover_kicker": "G20 정상회의",
+    "cover_title": "G20 AI 규제는\n각국이 정한다",
+    "cover_subtitle": "공통 규범 대신 자발적 협력 택한 도럴선언",
+    "slides": [
+      {
+        "heading": "무슨 일이 있었나",
+        "highlight": "각국 주권",
+        "points": [
+          "미국 G20 정상회의에서 **도럴선언**이 나왔어요",
+          "AI 정책은 **각국이** 따로 정하기로 했어요",
+          "국제협력은 **자발적**으로 참여하는 방식이에요"
+        ],
+        "terms": [
+          {
+            "term": "G20",
+            "meaning": "주요 20개국이 모여 세계 경제를 논의하는 협의체"
+          }
+        ]
+      },
+      {
+        "heading": "선언에 담긴 AI 원칙",
+        "highlight": "",
+        "points": [
+          "새 규제는 기존 제도로 **못 다룰** 문제에 집중",
+          "**사이버보안** 등 AI 관련 위험에 대응",
+          "직업 **재교육**과 평생교육에 투자 확대"
+        ],
+        "terms": [
+          {
+            "term": "사이버보안",
+            "meaning": "해킹 등으로부터 전산망과 정보를 지키는 일"
+          }
+        ]
+      },
+      {
+        "heading": "입장은 엇갈렸어요",
+        "highlight": "",
+        "points": [
+          "미국은 **포괄적인** 국제 규제 체제에 반대했어요",
+          "중국 등과 **안전장치** 논의는 할 수 있다고 했어요",
+          "브라질 측은 공식 선언으로 **인정하지** 않았어요"
+        ],
+        "terms": []
+      },
+      {
+        "heading": "나에게는?",
+        "highlight": "",
+        "points": [
+          "AI 규칙과 이용자 보호가 **나라마다** 다를 수 있어요",
+          "한국은 2028년 G20 **의장국**을 맡아요",
+          "AI **재교육** 지원이 나오는지 확인해 보세요"
+        ],
+        "terms": [
+          {
+            "term": "의장국",
+            "meaning": "그해 회의를 열고 의제를 이끄는 나라"
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "AI 정책은 각국이 따로 결정",
+      "국제협력은 자발적 참여 방식",
+      "한국은 2028년 G20 의장국"
+    ],
+    "question": "AI 규제, 나라마다 정하는 게 좋을까요, 함께 정하는 게 좋을까요?",
+    "caption": "G20 정상회의에서 AI 정책은 각국이 주권을 갖고 정한다는 내용의 도럴선언이 나왔어요.\n\n국제협력은 모범 사례 공유 같은 자발적 참여를 바탕으로 하고, 새 규제는 기존 제도로 다루기 어려운 기술 문제에 집중하도록 권고했어요. 사이버보안 위험 대응과 직업 재교육 투자도 함께 강조했어요.\n\n다만 브라질 측은 이를 공식 G20 선언으로 인정하지 않는다고 밝혔어요. 한국은 2028년 의장국을 맡아요.",
+    "hashtags": [
+      "AGI시대경제",
+      "G20",
+      "AI규제",
+      "인공지능",
+      "AI정책",
+      "도럴선언",
+      "사이버보안",
+      "재교육"
+    ],
+    "needs_disclaimer": false,
+    "claims": [
+      {
+        "claim": "G20 정상들이 미국 마이애미 회의에서 선언을 냄",
+        "source": 1,
+        "evidence": "We, Leaders of the G20 who assembled in Miami, Florida, for a historic summit"
+      },
+      {
+        "claim": "도럴선언 공개",
+        "source": 2,
+        "evidence": "미국 백악관은 15일(현지시간) 홈페이지에서 이 같은 내용을 담은 도럴 선언(Doral Declaration)을 공개했다."
+      },
+      {
+        "claim": "AI 등 신기술 정책은 각국이 주권을 갖고 정함",
+        "source": 1,
+        "evidence": "We will each develop our own policies and preserve national sovereignty in the governance of emerging technologies"
+      },
+      {
+        "claim": "AI 거버넌스는 각국 주권",
+        "source": 3,
+        "evidence": "AI 거버넌스와 관련해서는 각국이 주권을 유지한다는 원칙을 명시했다."
+      },
+      {
+        "claim": "공통 규범을 정하지 못함",
+        "source": 4,
+        "evidence": "회원국들이 AI를 어떻게 규제할지 공통의 규범을 정하지는 못했네요?"
+      },
+      {
+        "claim": "국제협력은 자발적이며 모범 사례 공유 포함",
+        "source": 1,
+        "evidence": "We support voluntary international cooperation, including the sharing of best practices"
+      },
+      {
+        "claim": "국제협력은 자발적 참여에 기반",
+        "source": 3,
+        "evidence": "국제협력도 모범 사례 공유와 기술 역량 강화 등 자발적인 참여에 기반하도록 했다."
+      },
+      {
+        "claim": "새 규제는 기존 제도로 다루기 어려운 문제에 집중하도록 권고",
+        "source": 3,
+        "evidence": "신규 규제는 기존 제도로 대응하기 어려운 기술적 문제에 집중하도록 권고했다."
+      },
+      {
+        "claim": "사이버보안 등 AI 관련 위험 대응",
+        "source": 1,
+        "evidence": "We emphasize the importance of addressing SI-related risks, such as cybersecurity risks to our digital systems"
+      },
+      {
+        "claim": "직업 재교육·평생교육 투자 확대",
+        "source": 3,
+        "evidence": "직업 재교육과 숙련도 향상, 평생교육에 대한 투자를 확대해"
+      },
+      {
+        "claim": "미국은 포괄적 국제 규제 체제에 반대",
+        "source": 3,
+        "evidence": "포괄적인 국제 규제 체제 구축에는 반대한다"
+      },
+      {
+        "claim": "중국 등과 AI 안전장치 논의 가능",
+        "source": 3,
+        "evidence": "중국 등과 AI 안전장치 마련을 논의할 수 있다"
+      },
+      {
+        "claim": "브라질 측은 공식 G20 선언으로 인정하지 않음",
+        "source": 2,
+        "evidence": "브라질은 도럴 선언을 공식 G20 선언으로 인정하지 않는다고 밝혔다."
+      },
+      {
+        "claim": "한국은 2028년 G20 의장국",
+        "source": 3,
+        "evidence": "선언문에는 향후 G20 의장국을 맡을 영국(2027년), 한국(2028년), 멕시코(2029년), 사우디아라비아(2030년)에 대한 지지 표명도 담겼다."
+      },
+      {
+        "claim": "도럴선언의 AI는 원문에서 초지능(SI)으로 표기",
+        "source": 2,
+        "evidence": "선언문에 AI 대신 트럼프 대통령이 선호하는 '초지능' 표현이 사용된 점도 눈에 띈다"
+      }
+    ]
+  },
+  "kind": "news",
+  "custom": false,
+  "request": "G20 AI 규제는 각국이 정한다",
+  "sources": [
+    {
+      "title": "Doral Declaration",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+      "source": "미 백악관",
+      "published": "2026-12-15",
+      "tier": "official"
+    },
+    {
+      "title": "美, G20 '도럴선언' 공개…\"초지능 등 신기술 주권 유지\"",
+      "url": "https://view.asiae.co.kr/article/2026121607014584471",
+      "source": "아시아경제",
+      "published": "2026-12-16",
+      "tier": "press"
+    },
+    {
+      "title": "G20 ‘도럴선언’ 채택⋯규제 완화로 성장 촉진ㆍAI 정책 주권 보장",
+      "url": "https://www.etoday.co.kr/news/view/2661353",
+      "source": "이투데이",
+      "published": "2026-12-16",
+      "tier": "press"
+    },
+    {
+      "title": "G20 도럴 선언 발표…\"자국 주권 아래 AI 규제\"",
+      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894873",
+      "source": "SBS",
+      "published": "2026-12-16",
+      "tier": "press"
+    }
+  ],
+  "story": {
+    "reason": "주요국 정상들이 AI 규제를 국제 공통 규범이 아니라 각국 주권에 맡기기로 한 선언으로, 여러 매체가 다룬 이번 주 가장 비중 있는 AI 정책 소식이에요.",
+    "angle": "세계 공통 AI 규칙이 없을 때 이용자와 일하는 사람에게 무엇이 달라지는지 살펴봐요.",
+    "category": "정책·규제"
+  },
+  "verification": {
+    "passed": true,
+    "problems": [],
+    "verified": [
+      {
+        "claim": "G20 정상들이 미국 마이애미 회의에서 선언을 냄",
+        "source": 1
+      },
+      {
+        "claim": "도럴선언 공개",
+        "source": 2
+      },
+      {
+        "claim": "AI 등 신기술 정책은 각국이 주권을 갖고 정함",
+        "source": 1
+      },
+      {
+        "claim": "AI 거버넌스는 각국 주권",
+        "source": 3
+      },
+      {
+        "claim": "공통 규범을 정하지 못함",
+        "source": 4
+      },
+      {
+        "claim": "국제협력은 자발적이며 모범 사례 공유 포함",
+        "source": 1
+      },
+      {
+        "claim": "국제협력은 자발적 참여에 기반",
+        "source": 3
+      },
+      {
+        "claim": "새 규제는 기존 제도로 다루기 어려운 문제에 집중하도록 권고",
+        "source": 3
+      },
+      {
+        "claim": "사이버보안 등 AI 관련 위험 대응",
+        "source": 1
+      },
+      {
+        "claim": "직업 재교육·평생교육 투자 확대",
+        "source": 3
+      },
+      {
+        "claim": "미국은 포괄적 국제 규제 체제에 반대",
+        "source": 3
+      },
+      {
+        "claim": "중국 등과 AI 안전장치 논의 가능",
+        "source": 3
+      },
+      {
+        "claim": "브라질 측은 공식 G20 선언으로 인정하지 않음",
+        "source": 2
+      },
+      {
+        "claim": "한국은 2028년 G20 의장국",
+        "source": 3
+      },
+      {
+        "claim": "도럴선언의 AI는 원문에서 초지능(SI)으로 표기",
+        "source": 2
+      }
+    ]
+  }
+}
